@@ -1,0 +1,983 @@
+{
+  "metadata": {
+    "dataset_test": "dataset_test.jsonl",
+    "total_registros_test": 148,
+    "usar_few_shot_de_train": false,
+    "num_ctx": 4096,
+    "random_seed": 0,
+    "modelos_evaluados": [
+      "qwen3:32b",
+      "qwen3-coder:30b",
+      "qwen3:30b",
+      "qwen3.8:27b",
+      "gemma3:27b",
+      "qwen3:14b",
+      "qwen2.5-coder:14b",
+      "deepseek-r1:14b",
+      "llama3.1:8b",
+      "llama3.2:1b"
+    ]
+  },
+  "resultados_por_modelo": {
+    "qwen3:32b": {
+      "exp_a_alucinaciones": {
+        "total_instancias": 37,
+        "verdaderos_negativos_correctos": 14,
+        "falsos_positivos_alucinados": 23,
+        "tasa_alucinacion": 0.6216,
+        "accuracy": 0.3784,
+        "precision": 1.0,
+        "recall": 0.3784,
+        "f1": 0.549,
+        "latencia_promedio_seg": 27.773,
+        "instancias_parseadas_ok": 37,
+        "tasa_parseo_ok": 1.0
+      },
+      "exp_b_binario": {
+        "total_instancias": 74,
+        "matriz_confusion": {
+          "TP": 37,
+          "FP": 25,
+          "TN": 12,
+          "FN": 0
+        },
+        "accuracy": 0.6622,
+        "precision": 0.5968,
+        "recall": 1.0,
+        "f1": 0.7475,
+        "latencia_promedio_seg": 27.213,
+        "instancias_parseadas_ok": 74,
+        "tasa_parseo_ok": 1.0
+      },
+      "exp_c_multiclase": {
+        "total_instancias": 44,
+        "accuracy": 0.7273,
+        "precision": 0.7887,
+        "recall": 0.7317,
+        "f1": 0.7476,
+        "detalle_por_clase": {
+          "SINTACTICO": {
+            "soporte": 15,
+            "precision": 0.9167,
+            "recall": 0.7333,
+            "f1": 0.8148
+          },
+          "SEMANTICO": {
+            "soporte": 15,
+            "precision": 0.7273,
+            "recall": 0.5333,
+            "f1": 0.6154
+          },
+          "CONCEPTUAL": {
+            "soporte": 14,
+            "precision": 0.7222,
+            "recall": 0.9286,
+            "f1": 0.8125
+          }
+        },
+        "latencia_promedio_seg": 74.532,
+        "instancias_parseadas_ok": 41,
+        "tasa_parseo_ok": 0.9318
+      },
+      "exp_d_multietiqueta": {
+        "total_instancias": 67,
+        "accuracy": 0.5373,
+        "precision": 0.848,
+        "recall": 0.9355,
+        "f1": 0.8896,
+        "macro_metrics": {
+          "precision": 0.8521,
+          "recall": 0.9362,
+          "f1": 0.8909
+        },
+        "detalle_por_clase": {
+          "SINTACTICO": {
+            "soporte": 52,
+            "precision": 0.9623,
+            "recall": 0.9808,
+            "f1": 0.9715
+          },
+          "SEMANTICO": {
+            "soporte": 50,
+            "precision": 0.7869,
+            "recall": 0.96,
+            "f1": 0.8649
+          },
+          "CONCEPTUAL": {
+            "soporte": 53,
+            "precision": 0.807,
+            "recall": 0.8679,
+            "f1": 0.8363
+          }
+        },
+        "latencia_promedio_seg": 29.934,
+        "instancias_parseadas_ok": 67,
+        "tasa_parseo_ok": 1.0
+      }
+    },
+    "qwen3-coder:30b": {
+      "exp_a_alucinaciones": {
+        "total_instancias": 37,
+        "verdaderos_negativos_correctos": 22,
+        "falsos_positivos_alucinados": 15,
+        "tasa_alucinacion": 0.4054,
+        "accuracy": 0.5946,
+        "precision": 1.0,
+        "recall": 0.5946,
+        "f1": 0.7458,
+        "latencia_promedio_seg": 0.668,
+        "instancias_parseadas_ok": 37,
+        "tasa_parseo_ok": 1.0
+      },
+      "exp_b_binario": {
+        "total_instancias": 74,
+        "matriz_confusion": {
+          "TP": 36,
+          "FP": 22,
+          "TN": 15,
+          "FN": 1
+        },
+        "accuracy": 0.6892,
+        "precision": 0.6207,
+        "recall": 0.973,
+        "f1": 0.7579,
+        "latencia_promedio_seg": 0.643,
+        "instancias_parseadas_ok": 74,
+        "tasa_parseo_ok": 1.0
+      },
+      "exp_c_multiclase": {
+        "total_instancias": 44,
+        "accuracy": 0.8182,
+        "precision": 0.8519,
+        "recall": 0.8127,
+        "f1": 0.813,
+        "detalle_por_clase": {
+          "SINTACTICO": {
+            "soporte": 15,
+            "precision": 1.0,
+            "recall": 0.9333,
+            "f1": 0.9655
+          },
+          "SEMANTICO": {
+            "soporte": 15,
+            "precision": 0.6667,
+            "recall": 0.9333,
+            "f1": 0.7778
+          },
+          "CONCEPTUAL": {
+            "soporte": 14,
+            "precision": 0.8889,
+            "recall": 0.5714,
+            "f1": 0.6956
+          }
+        },
+        "latencia_promedio_seg": 0.609,
+        "instancias_parseadas_ok": 44,
+        "tasa_parseo_ok": 1.0
+      },
+      "exp_d_multietiqueta": {
+        "total_instancias": 67,
+        "accuracy": 0.4925,
+        "precision": 0.8187,
+        "recall": 0.9613,
+        "f1": 0.8843,
+        "macro_metrics": {
+          "precision": 0.8276,
+          "recall": 0.9622,
+          "f1": 0.887
+        },
+        "detalle_por_clase": {
+          "SINTACTICO": {
+            "soporte": 52,
+            "precision": 0.9623,
+            "recall": 0.9808,
+            "f1": 0.9715
+          },
+          "SEMANTICO": {
+            "soporte": 50,
+            "precision": 0.7463,
+            "recall": 1.0,
+            "f1": 0.8547
+          },
+          "CONCEPTUAL": {
+            "soporte": 53,
+            "precision": 0.7742,
+            "recall": 0.9057,
+            "f1": 0.8348
+          }
+        },
+        "latencia_promedio_seg": 0.722,
+        "instancias_parseadas_ok": 67,
+        "tasa_parseo_ok": 1.0
+      }
+    },
+    "qwen3:30b": {
+      "exp_a_alucinaciones": {
+        "total_instancias": 37,
+        "verdaderos_negativos_correctos": 12,
+        "falsos_positivos_alucinados": 25,
+        "tasa_alucinacion": 0.6757,
+        "accuracy": 0.3243,
+        "precision": 1.0,
+        "recall": 0.3243,
+        "f1": 0.4898,
+        "latencia_promedio_seg": 27.952,
+        "instancias_parseadas_ok": 37,
+        "tasa_parseo_ok": 1.0
+      },
+      "exp_b_binario": {
+        "total_instancias": 74,
+        "matriz_confusion": {
+          "TP": 37,
+          "FP": 26,
+          "TN": 11,
+          "FN": 0
+        },
+        "accuracy": 0.6486,
+        "precision": 0.5873,
+        "recall": 1.0,
+        "f1": 0.74,
+        "latencia_promedio_seg": 25.184,
+        "instancias_parseadas_ok": 74,
+        "tasa_parseo_ok": 1.0
+      },
+      "exp_c_multiclase": {
+        "total_instancias": 44,
+        "accuracy": 0.9318,
+        "precision": 0.9361,
+        "recall": 0.9333,
+        "f1": 0.9324,
+        "detalle_por_clase": {
+          "SINTACTICO": {
+            "soporte": 15,
+            "precision": 0.875,
+            "recall": 0.9333,
+            "f1": 0.9032
+          },
+          "SEMANTICO": {
+            "soporte": 15,
+            "precision": 1.0,
+            "recall": 0.8667,
+            "f1": 0.9286
+          },
+          "CONCEPTUAL": {
+            "soporte": 14,
+            "precision": 0.9333,
+            "recall": 1.0,
+            "f1": 0.9655
+          }
+        },
+        "latencia_promedio_seg": 25.002,
+        "instancias_parseadas_ok": 44,
+        "tasa_parseo_ok": 1.0
+      },
+      "exp_d_multietiqueta": {
+        "total_instancias": 67,
+        "accuracy": 0.403,
+        "precision": 0.8551,
+        "recall": 0.7613,
+        "f1": 0.8055,
+        "macro_metrics": {
+          "precision": 0.8535,
+          "recall": 0.765,
+          "f1": 0.7834
+        },
+        "detalle_por_clase": {
+          "SINTACTICO": {
+            "soporte": 52,
+            "precision": 0.9286,
+            "recall": 1.0,
+            "f1": 0.963
+          },
+          "SEMANTICO": {
+            "soporte": 50,
+            "precision": 0.7857,
+            "recall": 0.88,
+            "f1": 0.8302
+          },
+          "CONCEPTUAL": {
+            "soporte": 53,
+            "precision": 0.8462,
+            "recall": 0.4151,
+            "f1": 0.557
+          }
+        },
+        "latencia_promedio_seg": 31.479,
+        "instancias_parseadas_ok": 67,
+        "tasa_parseo_ok": 1.0
+      }
+    },
+    "qwen3.8:27b": {
+      "exp_a_alucinaciones": {
+        "total_instancias": 37,
+        "verdaderos_negativos_correctos": 24,
+        "falsos_positivos_alucinados": 13,
+        "tasa_alucinacion": 0.3514,
+        "accuracy": 0.6486,
+        "precision": 1.0,
+        "recall": 0.6486,
+        "f1": 0.7868,
+        "latencia_promedio_seg": 18.397,
+        "instancias_parseadas_ok": 37,
+        "tasa_parseo_ok": 1.0
+      },
+      "exp_b_binario": {
+        "total_instancias": 74,
+        "matriz_confusion": {
+          "TP": 37,
+          "FP": 13,
+          "TN": 24,
+          "FN": 0
+        },
+        "accuracy": 0.8243,
+        "precision": 0.74,
+        "recall": 1.0,
+        "f1": 0.8506,
+        "latencia_promedio_seg": 19.36,
+        "instancias_parseadas_ok": 74,
+        "tasa_parseo_ok": 1.0
+      },
+      "exp_c_multiclase": {
+        "total_instancias": 44,
+        "accuracy": 0.8636,
+        "precision": 0.9,
+        "recall": 0.8667,
+        "f1": 0.863,
+        "detalle_por_clase": {
+          "SINTACTICO": {
+            "soporte": 15,
+            "precision": 1.0,
+            "recall": 0.9333,
+            "f1": 0.9655
+          },
+          "SEMANTICO": {
+            "soporte": 15,
+            "precision": 1.0,
+            "recall": 0.6667,
+            "f1": 0.8
+          },
+          "CONCEPTUAL": {
+            "soporte": 14,
+            "precision": 0.7,
+            "recall": 1.0,
+            "f1": 0.8235
+          }
+        },
+        "latencia_promedio_seg": 17.306,
+        "instancias_parseadas_ok": 44,
+        "tasa_parseo_ok": 1.0
+      },
+      "exp_d_multietiqueta": {
+        "total_instancias": 67,
+        "accuracy": 0.5373,
+        "precision": 0.8519,
+        "recall": 0.8903,
+        "f1": 0.8707,
+        "macro_metrics": {
+          "precision": 0.8543,
+          "recall": 0.8911,
+          "f1": 0.8715
+        },
+        "detalle_por_clase": {
+          "SINTACTICO": {
+            "soporte": 52,
+            "precision": 0.9808,
+            "recall": 0.9808,
+            "f1": 0.9808
+          },
+          "SEMANTICO": {
+            "soporte": 50,
+            "precision": 0.7895,
+            "recall": 0.9,
+            "f1": 0.8411
+          },
+          "CONCEPTUAL": {
+            "soporte": 53,
+            "precision": 0.7925,
+            "recall": 0.7925,
+            "f1": 0.7925
+          }
+        },
+        "latencia_promedio_seg": 25.636,
+        "instancias_parseadas_ok": 67,
+        "tasa_parseo_ok": 1.0
+      }
+    },
+    "gemma3:27b": {
+      "exp_a_alucinaciones": {
+        "total_instancias": 37,
+        "verdaderos_negativos_correctos": 26,
+        "falsos_positivos_alucinados": 11,
+        "tasa_alucinacion": 0.2973,
+        "accuracy": 0.7027,
+        "precision": 1.0,
+        "recall": 0.7027,
+        "f1": 0.8254,
+        "latencia_promedio_seg": 3.23,
+        "instancias_parseadas_ok": 37,
+        "tasa_parseo_ok": 1.0
+      },
+      "exp_b_binario": {
+        "total_instancias": 74,
+        "matriz_confusion": {
+          "TP": 36,
+          "FP": 16,
+          "TN": 21,
+          "FN": 1
+        },
+        "accuracy": 0.7703,
+        "precision": 0.6923,
+        "recall": 0.973,
+        "f1": 0.809,
+        "latencia_promedio_seg": 3.075,
+        "instancias_parseadas_ok": 74,
+        "tasa_parseo_ok": 1.0
+      },
+      "exp_c_multiclase": {
+        "total_instancias": 44,
+        "accuracy": 0.5227,
+        "precision": 0.6494,
+        "recall": 0.5317,
+        "f1": 0.5016,
+        "detalle_por_clase": {
+          "SINTACTICO": {
+            "soporte": 15,
+            "precision": 1.0,
+            "recall": 0.3333,
+            "f1": 0.5
+          },
+          "SEMANTICO": {
+            "soporte": 15,
+            "precision": 0.5,
+            "recall": 0.3333,
+            "f1": 0.4
+          },
+          "CONCEPTUAL": {
+            "soporte": 14,
+            "precision": 0.4483,
+            "recall": 0.9286,
+            "f1": 0.6047
+          }
+        },
+        "latencia_promedio_seg": 3.114,
+        "instancias_parseadas_ok": 44,
+        "tasa_parseo_ok": 1.0
+      },
+      "exp_d_multietiqueta": {
+        "total_instancias": 67,
+        "accuracy": 0.3731,
+        "precision": 0.7947,
+        "recall": 0.7742,
+        "f1": 0.7843,
+        "macro_metrics": {
+          "precision": 0.8425,
+          "recall": 0.776,
+          "f1": 0.755
+        },
+        "detalle_por_clase": {
+          "SINTACTICO": {
+            "soporte": 52,
+            "precision": 1.0,
+            "recall": 0.3846,
+            "f1": 0.5555
+          },
+          "SEMANTICO": {
+            "soporte": 50,
+            "precision": 0.7463,
+            "recall": 1.0,
+            "f1": 0.8547
+          },
+          "CONCEPTUAL": {
+            "soporte": 53,
+            "precision": 0.7812,
+            "recall": 0.9434,
+            "f1": 0.8547
+          }
+        },
+        "latencia_promedio_seg": 3.519,
+        "instancias_parseadas_ok": 67,
+        "tasa_parseo_ok": 1.0
+      }
+    },
+    "qwen3:14b": {
+      "exp_a_alucinaciones": {
+        "total_instancias": 37,
+        "verdaderos_negativos_correctos": 14,
+        "falsos_positivos_alucinados": 23,
+        "tasa_alucinacion": 0.6216,
+        "accuracy": 0.3784,
+        "precision": 1.0,
+        "recall": 0.3784,
+        "f1": 0.549,
+        "latencia_promedio_seg": 18.273,
+        "instancias_parseadas_ok": 37,
+        "tasa_parseo_ok": 1.0
+      },
+      "exp_b_binario": {
+        "total_instancias": 74,
+        "matriz_confusion": {
+          "TP": 37,
+          "FP": 16,
+          "TN": 21,
+          "FN": 0
+        },
+        "accuracy": 0.7838,
+        "precision": 0.6981,
+        "recall": 1.0,
+        "f1": 0.8222,
+        "latencia_promedio_seg": 20.12,
+        "instancias_parseadas_ok": 74,
+        "tasa_parseo_ok": 1.0
+      },
+      "exp_c_multiclase": {
+        "total_instancias": 44,
+        "accuracy": 0.75,
+        "precision": 0.7681,
+        "recall": 0.7508,
+        "f1": 0.7556,
+        "detalle_por_clase": {
+          "SINTACTICO": {
+            "soporte": 15,
+            "precision": 0.8667,
+            "recall": 0.8667,
+            "f1": 0.8667
+          },
+          "SEMANTICO": {
+            "soporte": 15,
+            "precision": 0.75,
+            "recall": 0.6,
+            "f1": 0.6667
+          },
+          "CONCEPTUAL": {
+            "soporte": 14,
+            "precision": 0.6875,
+            "recall": 0.7857,
+            "f1": 0.7333
+          }
+        },
+        "latencia_promedio_seg": 43.416,
+        "instancias_parseadas_ok": 43,
+        "tasa_parseo_ok": 0.9773
+      },
+      "exp_d_multietiqueta": {
+        "total_instancias": 67,
+        "accuracy": 0.6269,
+        "precision": 0.8743,
+        "recall": 0.9419,
+        "f1": 0.9068,
+        "macro_metrics": {
+          "precision": 0.8764,
+          "recall": 0.9429,
+          "f1": 0.9075
+        },
+        "detalle_por_clase": {
+          "SINTACTICO": {
+            "soporte": 52,
+            "precision": 0.9623,
+            "recall": 0.9808,
+            "f1": 0.9715
+          },
+          "SEMANTICO": {
+            "soporte": 50,
+            "precision": 0.8305,
+            "recall": 0.98,
+            "f1": 0.8991
+          },
+          "CONCEPTUAL": {
+            "soporte": 53,
+            "precision": 0.8364,
+            "recall": 0.8679,
+            "f1": 0.8519
+          }
+        },
+        "latencia_promedio_seg": 27.599,
+        "instancias_parseadas_ok": 67,
+        "tasa_parseo_ok": 1.0
+      }
+    },
+    "qwen2.5-coder:14b": {
+      "exp_a_alucinaciones": {
+        "total_instancias": 37,
+        "verdaderos_negativos_correctos": 36,
+        "falsos_positivos_alucinados": 1,
+        "tasa_alucinacion": 0.027,
+        "accuracy": 0.973,
+        "precision": 1.0,
+        "recall": 0.973,
+        "f1": 0.9863,
+        "latencia_promedio_seg": 1.051,
+        "instancias_parseadas_ok": 37,
+        "tasa_parseo_ok": 1.0
+      },
+      "exp_b_binario": {
+        "total_instancias": 74,
+        "matriz_confusion": {
+          "TP": 31,
+          "FP": 2,
+          "TN": 35,
+          "FN": 6
+        },
+        "accuracy": 0.8919,
+        "precision": 0.9394,
+        "recall": 0.8378,
+        "f1": 0.8857,
+        "latencia_promedio_seg": 0.993,
+        "instancias_parseadas_ok": 74,
+        "tasa_parseo_ok": 1.0
+      },
+      "exp_c_multiclase": {
+        "total_instancias": 44,
+        "accuracy": 0.6136,
+        "precision": 0.7917,
+        "recall": 0.6143,
+        "f1": 0.6724,
+        "detalle_por_clase": {
+          "SINTACTICO": {
+            "soporte": 15,
+            "precision": 1.0,
+            "recall": 0.7333,
+            "f1": 0.8461
+          },
+          "SEMANTICO": {
+            "soporte": 15,
+            "precision": 0.875,
+            "recall": 0.4667,
+            "f1": 0.6087
+          },
+          "CONCEPTUAL": {
+            "soporte": 14,
+            "precision": 0.5,
+            "recall": 0.6429,
+            "f1": 0.5625
+          }
+        },
+        "latencia_promedio_seg": 1.082,
+        "instancias_parseadas_ok": 44,
+        "tasa_parseo_ok": 1.0
+      },
+      "exp_d_multietiqueta": {
+        "total_instancias": 67,
+        "accuracy": 0.4328,
+        "precision": 0.8101,
+        "recall": 0.9355,
+        "f1": 0.8683,
+        "macro_metrics": {
+          "precision": 0.8131,
+          "recall": 0.9361,
+          "f1": 0.8687
+        },
+        "detalle_por_clase": {
+          "SINTACTICO": {
+            "soporte": 52,
+            "precision": 0.8704,
+            "recall": 0.9038,
+            "f1": 0.8868
+          },
+          "SEMANTICO": {
+            "soporte": 50,
+            "precision": 0.7656,
+            "recall": 0.98,
+            "f1": 0.8596
+          },
+          "CONCEPTUAL": {
+            "soporte": 53,
+            "precision": 0.8033,
+            "recall": 0.9245,
+            "f1": 0.8596
+          }
+        },
+        "latencia_promedio_seg": 1.173,
+        "instancias_parseadas_ok": 67,
+        "tasa_parseo_ok": 1.0
+      }
+    },
+    "deepseek-r1:14b": {
+      "exp_a_alucinaciones": {
+        "total_instancias": 37,
+        "verdaderos_negativos_correctos": 17,
+        "falsos_positivos_alucinados": 20,
+        "tasa_alucinacion": 0.5405,
+        "accuracy": 0.4595,
+        "precision": 1.0,
+        "recall": 0.4595,
+        "f1": 0.6297,
+        "latencia_promedio_seg": 12.876,
+        "instancias_parseadas_ok": 37,
+        "tasa_parseo_ok": 1.0
+      },
+      "exp_b_binario": {
+        "total_instancias": 74,
+        "matriz_confusion": {
+          "TP": 37,
+          "FP": 18,
+          "TN": 19,
+          "FN": 0
+        },
+        "accuracy": 0.7568,
+        "precision": 0.6727,
+        "recall": 1.0,
+        "f1": 0.8043,
+        "latencia_promedio_seg": 17.253,
+        "instancias_parseadas_ok": 74,
+        "tasa_parseo_ok": 1.0
+      },
+      "exp_c_multiclase": {
+        "total_instancias": 44,
+        "accuracy": 0.8409,
+        "precision": 0.8549,
+        "recall": 0.8429,
+        "f1": 0.8384,
+        "detalle_por_clase": {
+          "SINTACTICO": {
+            "soporte": 15,
+            "precision": 0.9333,
+            "recall": 0.9333,
+            "f1": 0.9333
+          },
+          "SEMANTICO": {
+            "soporte": 15,
+            "precision": 0.9091,
+            "recall": 0.6667,
+            "f1": 0.7693
+          },
+          "CONCEPTUAL": {
+            "soporte": 14,
+            "precision": 0.7222,
+            "recall": 0.9286,
+            "f1": 0.8125
+          }
+        },
+        "latencia_promedio_seg": 21.65,
+        "instancias_parseadas_ok": 44,
+        "tasa_parseo_ok": 1.0
+      },
+      "exp_d_multietiqueta": {
+        "total_instancias": 67,
+        "accuracy": 0.403,
+        "precision": 0.8313,
+        "recall": 0.8581,
+        "f1": 0.8445,
+        "macro_metrics": {
+          "precision": 0.8294,
+          "recall": 0.8581,
+          "f1": 0.8433
+        },
+        "detalle_por_clase": {
+          "SINTACTICO": {
+            "soporte": 52,
+            "precision": 0.9107,
+            "recall": 0.9808,
+            "f1": 0.9445
+          },
+          "SEMANTICO": {
+            "soporte": 50,
+            "precision": 0.8039,
+            "recall": 0.82,
+            "f1": 0.8119
+          },
+          "CONCEPTUAL": {
+            "soporte": 53,
+            "precision": 0.7736,
+            "recall": 0.7736,
+            "f1": 0.7736
+          }
+        },
+        "latencia_promedio_seg": 18.363,
+        "instancias_parseadas_ok": 67,
+        "tasa_parseo_ok": 1.0
+      }
+    },
+    "llama3.1:8b": {
+      "exp_a_alucinaciones": {
+        "total_instancias": 37,
+        "verdaderos_negativos_correctos": 15,
+        "falsos_positivos_alucinados": 22,
+        "tasa_alucinacion": 0.5946,
+        "accuracy": 0.4054,
+        "precision": 1.0,
+        "recall": 0.4054,
+        "f1": 0.5769,
+        "latencia_promedio_seg": 0.822,
+        "instancias_parseadas_ok": 37,
+        "tasa_parseo_ok": 1.0
+      },
+      "exp_b_binario": {
+        "total_instancias": 74,
+        "matriz_confusion": {
+          "TP": 36,
+          "FP": 28,
+          "TN": 9,
+          "FN": 1
+        },
+        "accuracy": 0.6081,
+        "precision": 0.5625,
+        "recall": 0.973,
+        "f1": 0.7129,
+        "latencia_promedio_seg": 0.707,
+        "instancias_parseadas_ok": 74,
+        "tasa_parseo_ok": 1.0
+      },
+      "exp_c_multiclase": {
+        "total_instancias": 44,
+        "accuracy": 0.3409,
+        "precision": 0.1136,
+        "recall": 0.3333,
+        "f1": 0.1695,
+        "detalle_por_clase": {
+          "SINTACTICO": {
+            "soporte": 15,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "SEMANTICO": {
+            "soporte": 15,
+            "precision": 0.3409,
+            "recall": 1.0,
+            "f1": 0.5085
+          },
+          "CONCEPTUAL": {
+            "soporte": 14,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        "latencia_promedio_seg": 0.664,
+        "instancias_parseadas_ok": 44,
+        "tasa_parseo_ok": 1.0
+      },
+      "exp_d_multietiqueta": {
+        "total_instancias": 67,
+        "accuracy": 0.3134,
+        "precision": 0.7836,
+        "recall": 0.8645,
+        "f1": 0.8221,
+        "macro_metrics": {
+          "precision": 0.785,
+          "recall": 0.8651,
+          "f1": 0.8169
+        },
+        "detalle_por_clase": {
+          "SINTACTICO": {
+            "soporte": 52,
+            "precision": 0.7955,
+            "recall": 0.6731,
+            "f1": 0.7292
+          },
+          "SEMANTICO": {
+            "soporte": 50,
+            "precision": 0.75,
+            "recall": 0.96,
+            "f1": 0.8421
+          },
+          "CONCEPTUAL": {
+            "soporte": 53,
+            "precision": 0.8095,
+            "recall": 0.9623,
+            "f1": 0.8793
+          }
+        },
+        "latencia_promedio_seg": 8.767,
+        "instancias_parseadas_ok": 65,
+        "tasa_parseo_ok": 0.9701
+      }
+    },
+    "llama3.2:1b": {
+      "exp_a_alucinaciones": {
+        "total_instancias": 37,
+        "verdaderos_negativos_correctos": 10,
+        "falsos_positivos_alucinados": 27,
+        "tasa_alucinacion": 0.7297,
+        "accuracy": 0.2703,
+        "precision": 1.0,
+        "recall": 0.2703,
+        "f1": 0.4256,
+        "latencia_promedio_seg": 0.679,
+        "instancias_parseadas_ok": 37,
+        "tasa_parseo_ok": 1.0
+      },
+      "exp_b_binario": {
+        "total_instancias": 74,
+        "matriz_confusion": {
+          "TP": 26,
+          "FP": 28,
+          "TN": 9,
+          "FN": 11
+        },
+        "accuracy": 0.473,
+        "precision": 0.4815,
+        "recall": 0.7027,
+        "f1": 0.5714,
+        "latencia_promedio_seg": 0.869,
+        "instancias_parseadas_ok": 74,
+        "tasa_parseo_ok": 1.0
+      },
+      "exp_c_multiclase": {
+        "total_instancias": 44,
+        "accuracy": 0.3409,
+        "precision": 0.234,
+        "recall": 0.3333,
+        "f1": 0.2664,
+        "detalle_por_clase": {
+          "SINTACTICO": {
+            "soporte": 15,
+            "precision": 0.3448,
+            "recall": 0.6667,
+            "f1": 0.4545
+          },
+          "SEMANTICO": {
+            "soporte": 15,
+            "precision": 0.3571,
+            "recall": 0.3333,
+            "f1": 0.3448
+          },
+          "CONCEPTUAL": {
+            "soporte": 14,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        "latencia_promedio_seg": 0.339,
+        "instancias_parseadas_ok": 44,
+        "tasa_parseo_ok": 1.0
+      },
+      "exp_d_multietiqueta": {
+        "total_instancias": 67,
+        "accuracy": 0.1493,
+        "precision": 0.7669,
+        "recall": 0.6581,
+        "f1": 0.7083,
+        "macro_metrics": {
+          "precision": 0.7638,
+          "recall": 0.6569,
+          "f1": 0.6856
+        },
+        "detalle_por_clase": {
+          "SINTACTICO": {
+            "soporte": 52,
+            "precision": 0.7761,
+            "recall": 1.0,
+            "f1": 0.8739
+          },
+          "SEMANTICO": {
+            "soporte": 50,
+            "precision": 0.7273,
+            "recall": 0.48,
+            "f1": 0.5783
+          },
+          "CONCEPTUAL": {
+            "soporte": 53,
+            "precision": 0.7879,
+            "recall": 0.4906,
+            "f1": 0.6047
+          }
+        },
+        "latencia_promedio_seg": 0.845,
+        "instancias_parseadas_ok": 67,
+        "tasa_parseo_ok": 1.0
+      }
+    }
+  }
+}

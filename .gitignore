@@ -1,0 +1,12 @@
+
+spider_data/
+*.sqlite
+*.splite
+
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+*.bak

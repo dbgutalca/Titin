@@ -1,0 +1,3989 @@
+{
+  "metadata": {
+    "dataset_test": "dataset_test.jsonl",
+    "total_registros_test": 148,
+    "usar_few_shot_de_train": false,
+    "random_seed": 0,
+    "modelos_evaluados": [
+      "qwen25-coder-14b-titin:v1.1"
+    ]
+  },
+  "resultados_por_modelo": {
+    "qwen25-coder-14b-titin:v1.1": {
+      "exp_a_alucinaciones": {
+        "metricas": {
+          "total_instancias": 37,
+          "verdaderos_negativos_correctos": 35,
+          "falsos_positivos_alucinados": 2,
+          "tasa_alucinacion": 0.0541,
+          "accuracy": 0.9459,
+          "precision": 1.0,
+          "recall": 0.9459,
+          "f1": 0.9722,
+          "latencia_promedio_seg": 1.506
+        },
+        "predicciones": [
+          {
+            "id": 737,
+            "seed_id": 185,
+            "base_de_datos": "architecture",
+            "dificultad": "hard",
+            "real": [],
+            "pred": {
+              "tiene_error": false,
+              "errores_detectados": [],
+              "justificacion": "La consulta SQL está correctamente escrita y cumple con el enunciado del problema.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.503
+          },
+          {
+            "id": 301,
+            "seed_id": 76,
+            "base_de_datos": "formula_1",
+            "dificultad": "medium",
+            "real": [],
+            "pred": {
+              "tiene_error": false,
+              "errores_detectados": [],
+              "justificacion": "La consulta SQL está correctamente escrita y cumple con el enunciado del problema.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.605
+          },
+          {
+            "id": 361,
+            "seed_id": 91,
+            "base_de_datos": "baseball_1",
+            "dificultad": "medium",
+            "real": [],
+            "pred": {
+              "tiene_error": false,
+              "errores_detectados": [],
+              "justificacion": "La consulta SQL está correctamente escrita y se alinea con el enunciado del problema.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.615
+          },
+          {
+            "id": 233,
+            "seed_id": 59,
+            "base_de_datos": "products_gen_characteristics",
+            "dificultad": "easy",
+            "real": [],
+            "pred": {
+              "tiene_error": false,
+              "errores_detectados": [],
+              "justificacion": "La consulta SQL está correctamente escrita y cumple con el enunciado del problema.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.199
+          },
+          {
+            "id": 989,
+            "seed_id": 248,
+            "base_de_datos": "formula_1",
+            "dificultad": "extra",
+            "real": [],
+            "pred": {
+              "tiene_error": false,
+              "errores_detectados": [],
+              "justificacion": "La consulta SQL está correctamente escrita y cumple con el enunciado del problema.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.193
+          },
+          {
+            "id": 813,
+            "seed_id": 204,
+            "base_de_datos": "network_2",
+            "dificultad": "hard",
+            "real": [],
+            "pred": {
+              "tiene_error": false,
+              "errores_detectados": [],
+              "justificacion": "La consulta SQL está correctamente escrita y cumple con el enunciado del problema.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.885
+          },
+          {
+            "id": 589,
+            "seed_id": 148,
+            "base_de_datos": "architecture",
+            "dificultad": "medium",
+            "real": [],
+            "pred": {
+              "tiene_error": false,
+              "errores_detectados": [],
+              "justificacion": "La consulta SQL está correctamente escrita y cumple con el enunciado del problema.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.399
+          },
+          {
+            "id": 389,
+            "seed_id": 98,
+            "base_de_datos": "architecture",
+            "dificultad": "medium",
+            "real": [],
+            "pred": {
+              "tiene_error": false,
+              "errores_detectados": [],
+              "justificacion": "La consulta SQL cumple con la sintaxis ANSI-SQL y no viola el esquema DDL. Además, la lógica relacional de la consulta resuelve correctamente la intención del enunciado.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.809
+          },
+          {
+            "id": 809,
+            "seed_id": 203,
+            "base_de_datos": "products_gen_characteristics",
+            "dificultad": "hard",
+            "real": [],
+            "pred": {
+              "tiene_error": false,
+              "errores_detectados": [],
+              "justificacion": "La consulta SQL está correctamente escrita y no contiene errores sintácticos, semánticos o conceptuales.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.315
+          },
+          {
+            "id": 513,
+            "seed_id": 129,
+            "base_de_datos": "customers_and_addresses",
+            "dificultad": "medium",
+            "real": [],
+            "pred": {
+              "tiene_error": false,
+              "errores_detectados": [],
+              "justificacion": "La consulta SQL está correctamente escrita y no contiene errores sintácticos, semánticos o conceptuales.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.392
+          },
+          {
+            "id": 33,
+            "seed_id": 9,
+            "base_de_datos": "products_gen_characteristics",
+            "dificultad": "easy",
+            "real": [],
+            "pred": {
+              "tiene_error": false,
+              "errores_detectados": [],
+              "justificacion": "La consulta SQL está correctamente escrita y se alinea con el esquema DDL proporcionado. No hay errores sintácticos, semánticos o conceptuales.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.893
+          },
+          {
+            "id": 173,
+            "seed_id": 44,
+            "base_de_datos": "baseball_1",
+            "dificultad": "easy",
+            "real": [],
+            "pred": {
+              "tiene_error": false,
+              "errores_detectados": [],
+              "justificacion": "La consulta SQL está correctamente escrita y se alinea con el enunciado del problema.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.316
+          },
+          {
+            "id": 449,
+            "seed_id": 113,
+            "base_de_datos": "department_store",
+            "dificultad": "medium",
+            "real": [],
+            "pred": {
+              "tiene_error": false,
+              "errores_detectados": [],
+              "justificacion": "La consulta SQL está correctamente escrita y cumple con el enunciado del problema.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.392
+          },
+          {
+            "id": 249,
+            "seed_id": 63,
+            "base_de_datos": "department_store",
+            "dificultad": "medium",
+            "real": [],
+            "pred": {
+              "tiene_error": false,
+              "errores_detectados": [],
+              "justificacion": "La consulta SQL está correctamente escrita y cumple con el enunciado del problema.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.107
+          },
+          {
+            "id": 921,
+            "seed_id": 231,
+            "base_de_datos": "baseball_1",
+            "dificultad": "extra",
+            "real": [],
+            "pred": {
+              "tiene_error": false,
+              "errores_detectados": [],
+              "justificacion": "La consulta SQL está correctamente escrita y cumple con el enunciado del problema. Utiliza INTERSECT para encontrar los jugadores que aparecen en ambos años.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.586
+          },
+          {
+            "id": 313,
+            "seed_id": 79,
+            "base_de_datos": "customers_and_addresses",
+            "dificultad": "medium",
+            "real": [],
+            "pred": {
+              "tiene_error": false,
+              "errores_detectados": [],
+              "justificacion": "La consulta SQL está correctamente escrita y no contiene errores sintácticos, semánticos o conceptuales.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.39
+          },
+          {
+            "id": 765,
+            "seed_id": 192,
+            "base_de_datos": "formula_1",
+            "dificultad": "hard",
+            "real": [],
+            "pred": {
+              "tiene_error": false,
+              "errores_detectados": [],
+              "justificacion": "La consulta SQL está correctamente escrita y cumple con el enunciado del problema.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.609
+          },
+          {
+            "id": 609,
+            "seed_id": 153,
+            "base_de_datos": "network_2",
+            "dificultad": "medium",
+            "real": [],
+            "pred": {
+              "tiene_error": false,
+              "errores_detectados": [],
+              "justificacion": "La consulta SQL está correctamente escrita y no contiene errores sintácticos, semánticos o conceptuales.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.214
+          },
+          {
+            "id": 409,
+            "seed_id": 103,
+            "base_de_datos": "network_2",
+            "dificultad": "medium",
+            "real": [],
+            "pred": {
+              "tiene_error": false,
+              "errores_detectados": [],
+              "justificacion": "La consulta SQL está correctamente escrita y no contiene errores sintácticos, semánticos o conceptuales.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.186
+          },
+          {
+            "id": 745,
+            "seed_id": 187,
+            "base_de_datos": "baseball_1",
+            "dificultad": "hard",
+            "real": [],
+            "pred": {
+              "tiene_error": false,
+              "errores_detectados": [],
+              "justificacion": "La consulta SQL está correctamente escrita y cumple con el enunciado del problema.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.192
+          },
+          {
+            "id": 973,
+            "seed_id": 244,
+            "base_de_datos": "customers_and_addresses",
+            "dificultad": "extra",
+            "real": [],
+            "pred": {
+              "tiene_error": false,
+              "errores_detectados": [],
+              "justificacion": "La consulta SQL está correctamente escrita y cumple con el enunciado del problema.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.915
+          },
+          {
+            "id": 917,
+            "seed_id": 230,
+            "base_de_datos": "department_store",
+            "dificultad": "extra",
+            "real": [],
+            "pred": {
+              "tiene_error": false,
+              "errores_detectados": [],
+              "justificacion": "La consulta SQL está correctamente escrita y cumple con el enunciado del problema.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.607
+          },
+          {
+            "id": 853,
+            "seed_id": 214,
+            "base_de_datos": "formula_1",
+            "dificultad": "extra",
+            "real": [],
+            "pred": {
+              "tiene_error": false,
+              "errores_detectados": [],
+              "justificacion": "La consulta SQL está correctamente escrita y cumple con el enunciado del problema.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.178
+          },
+          {
+            "id": 45,
+            "seed_id": 12,
+            "base_de_datos": "network_2",
+            "dificultad": "easy",
+            "real": [],
+            "pred": {
+              "tiene_error": false,
+              "errores_detectados": [],
+              "justificacion": "La consulta SQL está correctamente escrita y no viola ninguna regla del DDL o las semánticas de ANSI-SQL. También resuelve correctamente la intención del enunciado.",
+              "parse_ok": true
+            },
+            "latencia_seg": 2.3
+          },
+          {
+            "id": 245,
+            "seed_id": 62,
+            "base_de_datos": "network_2",
+            "dificultad": "easy",
+            "real": [],
+            "pred": {
+              "tiene_error": false,
+              "errores_detectados": [],
+              "justificacion": "La consulta SQL está correctamente escrita y no viola ninguna regla del DDL o las semánticas de ANSI-SQL. Además, resuelve correctamente el enunciado del problema.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.615
+          },
+          {
+            "id": 105,
+            "seed_id": 27,
+            "base_de_datos": "customers_and_addresses",
+            "dificultad": "easy",
+            "real": [],
+            "pred": {
+              "tiene_error": false,
+              "errores_detectados": [],
+              "justificacion": "La consulta SQL está correctamente escrita y no viola ninguna regla semántica del DDL. Además, resuelve correctamente el enunciado del problema.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.885
+          },
+          {
+            "id": 769,
+            "seed_id": 193,
+            "base_de_datos": "customers_and_addresses",
+            "dificultad": "hard",
+            "real": [],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "CONCEPTUAL"
+              ],
+              "justificacion": "La consulta SQL usa AND en lugar de OR para combinar las condiciones de las dos ciudades, por lo que no cumple con el enunciado del problema.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.522
+          },
+          {
+            "id": 717,
+            "seed_id": 180,
+            "base_de_datos": "department_store",
+            "dificultad": "hard",
+            "real": [],
+            "pred": {
+              "tiene_error": false,
+              "errores_detectados": [],
+              "justificacion": "La consulta SQL está correctamente escrita y cumple con el enunciado del problema.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.192
+          },
+          {
+            "id": 165,
+            "seed_id": 42,
+            "base_de_datos": "formula_1",
+            "dificultad": "easy",
+            "real": [],
+            "pred": {
+              "tiene_error": false,
+              "errores_detectados": [],
+              "justificacion": "La consulta SQL está correctamente escrita y cumple con el enunciado del problema.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.786
+          },
+          {
+            "id": 501,
+            "seed_id": 126,
+            "base_de_datos": "formula_1",
+            "dificultad": "medium",
+            "real": [],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "CONCEPTUAL"
+              ],
+              "justificacion": "La consulta ordena los tiempos de vuelta en orden descendente, por lo que devuelve el conductor con el tiempo de vuelta más largo, no el más corto como se solicita en el enunciado.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.907
+          },
+          {
+            "id": 177,
+            "seed_id": 45,
+            "base_de_datos": "department_store",
+            "dificultad": "easy",
+            "real": [],
+            "pred": {
+              "tiene_error": false,
+              "errores_detectados": [],
+              "justificacion": "La consulta SQL está correctamente escrita y no contiene errores sintácticos, semánticos o conceptuales.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.215
+          },
+          {
+            "id": 613,
+            "seed_id": 154,
+            "base_de_datos": "products_gen_characteristics",
+            "dificultad": "medium",
+            "real": [],
+            "pred": {
+              "tiene_error": false,
+              "errores_detectados": [],
+              "justificacion": "La consulta SQL está correctamente escrita y no contiene errores sintácticos, semánticos o conceptuales.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.292
+          },
+          {
+            "id": 913,
+            "seed_id": 229,
+            "base_de_datos": "architecture",
+            "dificultad": "extra",
+            "real": [],
+            "pred": {
+              "tiene_error": false,
+              "errores_detectados": [],
+              "justificacion": "La consulta SQL está correctamente escrita y cumple con el enunciado del problema.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.506
+          },
+          {
+            "id": 413,
+            "seed_id": 104,
+            "base_de_datos": "products_gen_characteristics",
+            "dificultad": "medium",
+            "real": [],
+            "pred": {
+              "tiene_error": false,
+              "errores_detectados": [],
+              "justificacion": "La consulta SQL está correctamente escrita y no contiene errores sintácticos, semánticos o conceptuales.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.285
+          },
+          {
+            "id": 57,
+            "seed_id": 15,
+            "base_de_datos": "architecture",
+            "dificultad": "easy",
+            "real": [],
+            "pred": {
+              "tiene_error": false,
+              "errores_detectados": [],
+              "justificacion": "La consulta SQL está correctamente escrita y cumple con el enunciado del problema.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.094
+          },
+          {
+            "id": 561,
+            "seed_id": 141,
+            "base_de_datos": "baseball_1",
+            "dificultad": "medium",
+            "real": [],
+            "pred": {
+              "tiene_error": false,
+              "errores_detectados": [],
+              "justificacion": "La consulta SQL está correctamente escrita y no contiene errores sintácticos, semánticos o conceptuales.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.898
+          },
+          {
+            "id": 837,
+            "seed_id": 210,
+            "base_de_datos": "customers_and_addresses",
+            "dificultad": "extra",
+            "real": [],
+            "pred": {
+              "tiene_error": false,
+              "errores_detectados": [],
+              "justificacion": "La consulta SQL está correctamente escrita y cumple con el enunciado del problema.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.716
+          }
+        ]
+      },
+      "exp_b_binario": {
+        "metricas": {
+          "total_instancias": 74,
+          "matriz_confusion": {
+            "TP": 37,
+            "FP": 2,
+            "TN": 35,
+            "FN": 0
+          },
+          "accuracy": 0.973,
+          "precision": 0.9487,
+          "recall": 1.0,
+          "f1": 0.9737,
+          "latencia_promedio_seg": 1.808
+        },
+        "predicciones": [
+          {
+            "id": 746,
+            "seed_id": 187,
+            "base_de_datos": "baseball_1",
+            "dificultad": "hard",
+            "real": [
+              "SINTACTICO"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SINTACTICO"
+              ],
+              "justificacion": "La consulta contiene un error sintáctico: la palabra clave 'SELEC' está mal escrita. Debería ser 'SELECT'.",
+              "parse_ok": true
+            },
+            "latencia_seg": 2.21
+          },
+          {
+            "id": 34,
+            "seed_id": 9,
+            "base_de_datos": "products_gen_characteristics",
+            "dificultad": "easy",
+            "real": [
+              "CONCEPTUAL"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "CONCEPTUAL"
+              ],
+              "justificacion": "La consulta intenta contar colores pero filtra los resultados para incluir solo aquellos que tienen al menos un producto asociado, lo cual no resuelve la intención de contar todos los colores.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.807
+          },
+          {
+            "id": 990,
+            "seed_id": 248,
+            "base_de_datos": "formula_1",
+            "dificultad": "extra",
+            "real": [
+              "SEMANTICO"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SEMANTICO"
+              ],
+              "justificacion": "COUNT(*) se usa en la cláusula WHERE, lo cual no es permitido en SQL estándar.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.908
+          },
+          {
+            "id": 810,
+            "seed_id": 203,
+            "base_de_datos": "products_gen_characteristics",
+            "dificultad": "hard",
+            "real": [
+              "SEMANTICO"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SEMANTICO"
+              ],
+              "justificacion": "La consulta intenta contar el número de productos, pero la cláusula GROUP BY agrupa por product_id, lo que no tiene sentido en este contexto. Además, la condición t1.typical_buying_price > 100 no está relacionada con la lógica del problema.",
+              "parse_ok": true
+            },
+            "latencia_seg": 2.378
+          },
+          {
+            "id": 609,
+            "seed_id": 153,
+            "base_de_datos": "network_2",
+            "dificultad": "medium",
+            "real": [],
+            "pred": {
+              "tiene_error": false,
+              "errores_detectados": [],
+              "justificacion": "La consulta SQL está correctamente escrita y no contiene errores sintácticos, semánticos o conceptuales.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.7
+          },
+          {
+            "id": 921,
+            "seed_id": 231,
+            "base_de_datos": "baseball_1",
+            "dificultad": "extra",
+            "real": [],
+            "pred": {
+              "tiene_error": false,
+              "errores_detectados": [],
+              "justificacion": "La consulta SQL está correctamente escrita y no contiene errores sintácticos, semánticos o conceptuales.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.899
+          },
+          {
+            "id": 838,
+            "seed_id": 210,
+            "base_de_datos": "customers_and_addresses",
+            "dificultad": "extra",
+            "real": [
+              "SINTACTICO"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SINTACTICO"
+              ],
+              "justificacion": "La consulta SQL contiene un error sintáctico debido a la palabra clave 'SELEC' en lugar de 'SELECT'.",
+              "parse_ok": true
+            },
+            "latencia_seg": 2.008
+          },
+          {
+            "id": 501,
+            "seed_id": 126,
+            "base_de_datos": "formula_1",
+            "dificultad": "medium",
+            "real": [],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "CONCEPTUAL"
+              ],
+              "justificacion": "La consulta ordena los tiempos de vuelta en orden descendente, por lo que el primer registro devuelto será el con el tiempo más largo, no el más corto como se solicita en la pregunta.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.994
+          },
+          {
+            "id": 610,
+            "seed_id": 153,
+            "base_de_datos": "network_2",
+            "dificultad": "medium",
+            "real": [
+              "SINTACTICO"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SINTACTICO"
+              ],
+              "justificacion": "La consulta SQL contiene un error sintáctico debido a la palabra clave 'SELEC' en lugar de 'SELECT' y un paréntesis de cierre extra al final de la consulta.",
+              "parse_ok": true
+            },
+            "latencia_seg": 2.421
+          },
+          {
+            "id": 922,
+            "seed_id": 231,
+            "base_de_datos": "baseball_1",
+            "dificultad": "extra",
+            "real": [
+              "CONCEPTUAL"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "CONCEPTUAL"
+              ],
+              "justificacion": "La consulta SQL utiliza el operador INTERSECT, que devuelve solo los registros que están presentes en ambos conjuntos. Sin embargo, la condición WHERE en cada SELECT incluye una disyunción (OR) con 'Washington Nationals', lo que significa que cualquier registro que cumpla con esa condición será incluido en ambos conjuntos, independientemente del año. Esto hace que el INTERSECT no funcione como se espera para encontrar jugadores que jugaron para 'Washington Nationals' en ambos años.",
+              "parse_ok": true
+            },
+            "latencia_seg": 3.778
+          },
+          {
+            "id": 33,
+            "seed_id": 9,
+            "base_de_datos": "products_gen_characteristics",
+            "dificultad": "easy",
+            "real": [],
+            "pred": {
+              "tiene_error": false,
+              "errores_detectados": [],
+              "justificacion": "La consulta SQL está correctamente escrita y no contiene errores sintácticos, semánticos o conceptuales.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.822
+          },
+          {
+            "id": 106,
+            "seed_id": 27,
+            "base_de_datos": "customers_and_addresses",
+            "dificultad": "easy",
+            "real": [
+              "CONCEPTUAL"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SEMANTICO",
+                "CONCEPTUAL"
+              ],
+              "justificacion": "La resta de fechas no está definida en SQL estándar. Además, el ORDER BY active_from_date DESC invierte la lógica del cálculo del promedio.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.886
+          },
+          {
+            "id": 233,
+            "seed_id": 59,
+            "base_de_datos": "products_gen_characteristics",
+            "dificultad": "easy",
+            "real": [],
+            "pred": {
+              "tiene_error": false,
+              "errores_detectados": [],
+              "justificacion": "La consulta SQL está correctamente escrita y no contiene errores sintácticos, semánticos o conceptuales.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.199
+          },
+          {
+            "id": 765,
+            "seed_id": 192,
+            "base_de_datos": "formula_1",
+            "dificultad": "hard",
+            "real": [],
+            "pred": {
+              "tiene_error": false,
+              "errores_detectados": [],
+              "justificacion": "La consulta SQL está correctamente escrita y no contiene errores sintácticos, semánticos o conceptuales.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.215
+          },
+          {
+            "id": 45,
+            "seed_id": 12,
+            "base_de_datos": "network_2",
+            "dificultad": "easy",
+            "real": [],
+            "pred": {
+              "tiene_error": false,
+              "errores_detectados": [],
+              "justificacion": "La consulta SQL está correctamente escrita y no contiene errores sintácticos, semánticos o conceptuales.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.285
+          },
+          {
+            "id": 414,
+            "seed_id": 104,
+            "base_de_datos": "products_gen_characteristics",
+            "dificultad": "medium",
+            "real": [
+              "SINTACTICO"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SINTACTICO"
+              ],
+              "justificacion": "La consulta contiene errores de sintaxis: 'SELEC' en lugar de 'SELECT', y 'WHER' en lugar de 'WHERE'.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.5
+          },
+          {
+            "id": 449,
+            "seed_id": 113,
+            "base_de_datos": "department_store",
+            "dificultad": "medium",
+            "real": [],
+            "pred": {
+              "tiene_error": false,
+              "errores_detectados": [],
+              "justificacion": "La consulta SQL está correctamente escrita y cumple con las reglas de sintaxis y semántica ANSI-SQL. Además, la lógica relacional resuelve correctamente la intención del enunciado.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.793
+          },
+          {
+            "id": 105,
+            "seed_id": 27,
+            "base_de_datos": "customers_and_addresses",
+            "dificultad": "easy",
+            "real": [],
+            "pred": {
+              "tiene_error": false,
+              "errores_detectados": [],
+              "justificacion": "La consulta SQL está correctamente escrita y no contiene errores sintácticos, semánticos o conceptuales.",
+              "parse_ok": true
+            },
+            "latencia_seg": 2.007
+          },
+          {
+            "id": 717,
+            "seed_id": 180,
+            "base_de_datos": "department_store",
+            "dificultad": "hard",
+            "real": [],
+            "pred": {
+              "tiene_error": false,
+              "errores_detectados": [],
+              "justificacion": "La consulta SQL está correctamente escrita y no contiene errores sintácticos, semánticos o conceptuales.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.4
+          },
+          {
+            "id": 166,
+            "seed_id": 42,
+            "base_de_datos": "formula_1",
+            "dificultad": "easy",
+            "real": [
+              "SINTACTICO"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SINTACTICO"
+              ],
+              "justificacion": "La consulta SQL contiene un error sintáctico debido a la palabra clave 'SELEC' en lugar de 'SELECT'.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.615
+          },
+          {
+            "id": 989,
+            "seed_id": 248,
+            "base_de_datos": "formula_1",
+            "dificultad": "extra",
+            "real": [],
+            "pred": {
+              "tiene_error": false,
+              "errores_detectados": [],
+              "justificacion": "La consulta SQL está correctamente escrita y no contiene errores sintácticos, semánticos o conceptuales.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.2
+          },
+          {
+            "id": 853,
+            "seed_id": 214,
+            "base_de_datos": "formula_1",
+            "dificultad": "extra",
+            "real": [],
+            "pred": {
+              "tiene_error": false,
+              "errores_detectados": [],
+              "justificacion": "La consulta SQL está correctamente escrita y no contiene errores sintácticos, semánticos o conceptuales.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.186
+          },
+          {
+            "id": 361,
+            "seed_id": 91,
+            "base_de_datos": "baseball_1",
+            "dificultad": "medium",
+            "real": [],
+            "pred": {
+              "tiene_error": false,
+              "errores_detectados": [],
+              "justificacion": "La consulta SQL está correctamente escrita y no contiene errores sintácticos, semánticos o conceptuales.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.3
+          },
+          {
+            "id": 413,
+            "seed_id": 104,
+            "base_de_datos": "products_gen_characteristics",
+            "dificultad": "medium",
+            "real": [],
+            "pred": {
+              "tiene_error": false,
+              "errores_detectados": [],
+              "justificacion": "La consulta SQL está correctamente escrita y no contiene errores sintácticos, semánticos o conceptuales.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.299
+          },
+          {
+            "id": 450,
+            "seed_id": 113,
+            "base_de_datos": "department_store",
+            "dificultad": "medium",
+            "real": [
+              "CONCEPTUAL"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "CONCEPTUAL"
+              ],
+              "justificacion": "La consulta une incorrectamente las tablas customer_orders y staff basándose en el customer_id de la primera y el staff_id de la segunda, lo cual no tiene sentido. Además, el WHERE incluye 'Returned' en lugar de 'Cancelled' como se especifica en el problema.",
+              "parse_ok": true
+            },
+            "latencia_seg": 2.392
+          },
+          {
+            "id": 174,
+            "seed_id": 44,
+            "base_de_datos": "baseball_1",
+            "dificultad": "easy",
+            "real": [
+              "SEMANTICO"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SEMANTICO"
+              ],
+              "justificacion": "El tipo de dato de la columna 'league_id' es TEXT, pero se compara con un valor entero (12345). Además, la cláusula GROUP BY no está relacionada con la pregunta original.",
+              "parse_ok": true
+            },
+            "latencia_seg": 2.716
+          },
+          {
+            "id": 502,
+            "seed_id": 126,
+            "base_de_datos": "formula_1",
+            "dificultad": "medium",
+            "real": [
+              "SEMANTICO"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SEMANTICO"
+              ],
+              "justificacion": "La consulta intenta contar el número de vueltas realizadas por cada piloto, pero ordena los resultados por el tiempo de la vuelta más lenta (milliseconds DESC), lo que no resuelve la intención de encontrar al piloto con el tiempo de vuelta más largo.",
+              "parse_ok": true
+            },
+            "latencia_seg": 3.0
+          },
+          {
+            "id": 301,
+            "seed_id": 76,
+            "base_de_datos": "formula_1",
+            "dificultad": "medium",
+            "real": [],
+            "pred": {
+              "tiene_error": false,
+              "errores_detectados": [],
+              "justificacion": "La consulta SQL está correctamente escrita y no contiene errores sintácticos, semánticos o conceptuales.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.284
+          },
+          {
+            "id": 837,
+            "seed_id": 210,
+            "base_de_datos": "customers_and_addresses",
+            "dificultad": "extra",
+            "real": [],
+            "pred": {
+              "tiene_error": false,
+              "errores_detectados": [],
+              "justificacion": "La consulta SQL utiliza correctamente la operación INTERSECT para encontrar los nombres de clientes que han comprado ambos productos Latte y Americano. No hay errores sintácticos, semánticos o conceptuales.",
+              "parse_ok": true
+            },
+            "latencia_seg": 2.322
+          },
+          {
+            "id": 769,
+            "seed_id": 193,
+            "base_de_datos": "customers_and_addresses",
+            "dificultad": "hard",
+            "real": [],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "CONCEPTUAL"
+              ],
+              "justificacion": "La consulta SQL está sintácticamente y semánticamente correcta, pero conceptualmente incorrecta porque usa AND en lugar de OR para combinar las condiciones de las dos ciudades.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.678
+          },
+          {
+            "id": 914,
+            "seed_id": 229,
+            "base_de_datos": "architecture",
+            "dificultad": "extra",
+            "real": [
+              "SEMANTICO"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SEMANTICO"
+              ],
+              "justificacion": "La columna 'age' no existe en la tabla 'architect', lo que causa un error semántico al intentar ordenar por ella.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.907
+          },
+          {
+            "id": 770,
+            "seed_id": 193,
+            "base_de_datos": "customers_and_addresses",
+            "dificultad": "hard",
+            "real": [
+              "SINTACTICO"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SINTACTICO"
+              ],
+              "justificacion": "La consulta SQL contiene errores de sintaxis: 'SELEC' en lugar de 'SELECT' y 'SELEC' en lugar de 'SELECT'.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.507
+          },
+          {
+            "id": 924,
+            "seed_id": 231,
+            "base_de_datos": "baseball_1",
+            "dificultad": "extra",
+            "real": [
+              "SINTACTICO"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SINTACTICO"
+              ],
+              "justificacion": "La consulta SQL contiene un error sintáctico debido a la palabra clave 'SELEC' en lugar de 'SELECT'.",
+              "parse_ok": true
+            },
+            "latencia_seg": 2.209
+          },
+          {
+            "id": 313,
+            "seed_id": 79,
+            "base_de_datos": "customers_and_addresses",
+            "dificultad": "medium",
+            "real": [],
+            "pred": {
+              "tiene_error": false,
+              "errores_detectados": [],
+              "justificacion": "La consulta SQL está correctamente escrita y no contiene errores sintácticos, semánticos o conceptuales.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.384
+          },
+          {
+            "id": 46,
+            "seed_id": 12,
+            "base_de_datos": "network_2",
+            "dificultad": "easy",
+            "real": [
+              "CONCEPTUAL"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SEMANTICO"
+              ],
+              "justificacion": "La consulta viola la regla ONLY_FULL_GROUP_BY al intentar filtrar por una columna (gender) que no está en la cláusula GROUP BY.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.592
+          },
+          {
+            "id": 614,
+            "seed_id": 154,
+            "base_de_datos": "products_gen_characteristics",
+            "dificultad": "medium",
+            "real": [
+              "SEMANTICO"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SEMANTICO"
+              ],
+              "justificacion": "El WHERE contiene una comparación entre un VARCHAR y un INTEGER, lo cual es incompatible.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.523
+          },
+          {
+            "id": 362,
+            "seed_id": 91,
+            "base_de_datos": "baseball_1",
+            "dificultad": "medium",
+            "real": [
+              "SINTACTICO"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SINTACTICO"
+              ],
+              "justificacion": "La consulta SQL contiene errores de sintaxis: 'SELEC' en lugar de 'SELECT', y 'WHER' en lugar de 'WHERE'.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.592
+          },
+          {
+            "id": 314,
+            "seed_id": 79,
+            "base_de_datos": "customers_and_addresses",
+            "dificultad": "medium",
+            "real": [
+              "CONCEPTUAL"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "CONCEPTUAL"
+              ],
+              "justificacion": "La consulta utiliza un LEFT JOIN seguido de un WHERE con una condición OR 1=1, lo que convierte el LEFT JOIN en un INNER JOIN implícito, ya que la condición OR 1=1 siempre es verdadera.",
+              "parse_ok": true
+            },
+            "latencia_seg": 2.725
+          },
+          {
+            "id": 302,
+            "seed_id": 76,
+            "base_de_datos": "formula_1",
+            "dificultad": "medium",
+            "real": [
+              "CONCEPTUAL"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "CONCEPTUAL"
+              ],
+              "justificacion": "La consulta utiliza un LEFT JOIN, lo que puede incluir registros de conductores sin tiempos de vuelta, lo cual no resuelve la intención de encontrar el conductor con el menor tiempo de vuelta.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.976
+          },
+          {
+            "id": 748,
+            "seed_id": 187,
+            "base_de_datos": "baseball_1",
+            "dificultad": "hard",
+            "real": [
+              "SINTACTICO"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SINTACTICO"
+              ],
+              "justificacion": "La consulta contiene un error sintáctico: la palabra clave 'SELEC' está mal escrita. Debería ser 'SELECT'.",
+              "parse_ok": true
+            },
+            "latencia_seg": 2.309
+          },
+          {
+            "id": 740,
+            "seed_id": 185,
+            "base_de_datos": "architecture",
+            "dificultad": "hard",
+            "real": [
+              "SEMANTICO"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SEMANTICO"
+              ],
+              "justificacion": "La consulta intenta ordenar por T1.length_meters, pero T1 es la tabla architect y no contiene la columna length_meters.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.514
+          },
+          {
+            "id": 916,
+            "seed_id": 229,
+            "base_de_datos": "architecture",
+            "dificultad": "extra",
+            "real": [
+              "SEMANTICO"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SEMANTICO"
+              ],
+              "justificacion": "La consulta intenta ordenar por T2.length_meters, pero T2 no está presente en la segunda parte del UNION, lo que viola las reglas de UNION en SQL.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.677
+          },
+          {
+            "id": 249,
+            "seed_id": 63,
+            "base_de_datos": "department_store",
+            "dificultad": "medium",
+            "real": [],
+            "pred": {
+              "tiene_error": false,
+              "errores_detectados": [],
+              "justificacion": "La consulta SQL está correctamente escrita y cumple con las reglas de sintaxis y semántica ANSI-SQL. Además, la lógica relacional resuelve correctamente la intención del enunciado.",
+              "parse_ok": true
+            },
+            "latencia_seg": 2.208
+          },
+          {
+            "id": 234,
+            "seed_id": 59,
+            "base_de_datos": "products_gen_characteristics",
+            "dificultad": "easy",
+            "real": [
+              "SINTACTICO"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SINTACTICO"
+              ],
+              "justificacion": "La consulta SQL contiene errores de sintaxis: 'SELEC' en lugar de 'SELECT', 'FRM' en lugar de 'FROM'.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.6
+          },
+          {
+            "id": 917,
+            "seed_id": 230,
+            "base_de_datos": "department_store",
+            "dificultad": "extra",
+            "real": [],
+            "pred": {
+              "tiene_error": false,
+              "errores_detectados": [],
+              "justificacion": "La consulta SQL está correctamente escrita y no contiene errores sintácticos, semánticos o conceptuales.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.3
+          },
+          {
+            "id": 246,
+            "seed_id": 62,
+            "base_de_datos": "network_2",
+            "dificultad": "easy",
+            "real": [
+              "SINTACTICO"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SINTACTICO"
+              ],
+              "justificacion": "La consulta SQL contiene errores de sintaxis: 'SELEC' en lugar de 'SELECT', falta un paréntesis al final de la subconsulta.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.614
+          },
+          {
+            "id": 389,
+            "seed_id": 98,
+            "base_de_datos": "architecture",
+            "dificultad": "medium",
+            "real": [],
+            "pred": {
+              "tiene_error": false,
+              "errores_detectados": [],
+              "justificacion": "La consulta SQL cumple con la sintaxis ANSI-SQL, no viola el esquema DDL y resuelve correctamente la intención del enunciado.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.478
+          },
+          {
+            "id": 410,
+            "seed_id": 103,
+            "base_de_datos": "network_2",
+            "dificultad": "medium",
+            "real": [
+              "CONCEPTUAL"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "CONCEPTUAL"
+              ],
+              "justificacion": "El uso de LEFT JOIN en combinación con una condición en el WHERE que filtra por T1.name = 'Bob' convierte la consulta en equivalente a un INNER JOIN, lo cual no resuelve la intención de obtener los amigos de Bob.",
+              "parse_ok": true
+            },
+            "latencia_seg": 2.314
+          },
+          {
+            "id": 409,
+            "seed_id": 103,
+            "base_de_datos": "network_2",
+            "dificultad": "medium",
+            "real": [],
+            "pred": {
+              "tiene_error": false,
+              "errores_detectados": [],
+              "justificacion": "La consulta SQL está correctamente escrita y no contiene errores sintácticos, semánticos o conceptuales.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.2
+          },
+          {
+            "id": 561,
+            "seed_id": 141,
+            "base_de_datos": "baseball_1",
+            "dificultad": "medium",
+            "real": [],
+            "pred": {
+              "tiene_error": false,
+              "errores_detectados": [],
+              "justificacion": "La consulta SQL está correctamente escrita y no contiene errores sintácticos, semánticos o conceptuales.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.802
+          },
+          {
+            "id": 745,
+            "seed_id": 187,
+            "base_de_datos": "baseball_1",
+            "dificultad": "hard",
+            "real": [],
+            "pred": {
+              "tiene_error": false,
+              "errores_detectados": [],
+              "justificacion": "La consulta SQL está correctamente escrita y no contiene errores sintácticos, semánticos o conceptuales.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.299
+          },
+          {
+            "id": 589,
+            "seed_id": 148,
+            "base_de_datos": "architecture",
+            "dificultad": "medium",
+            "real": [],
+            "pred": {
+              "tiene_error": false,
+              "errores_detectados": [],
+              "justificacion": "La consulta SQL está correctamente escrita y no contiene errores sintácticos, semánticos o conceptuales.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.992
+          },
+          {
+            "id": 772,
+            "seed_id": 193,
+            "base_de_datos": "customers_and_addresses",
+            "dificultad": "hard",
+            "real": [
+              "SEMANTICO"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SEMANTICO"
+              ],
+              "justificacion": "La consulta intenta agrupar por address_content en la segunda parte del UNION, pero COUNT(*) no está presente en esa parte, lo que viola las reglas de GROUP BY.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.693
+          },
+          {
+            "id": 913,
+            "seed_id": 229,
+            "base_de_datos": "architecture",
+            "dificultad": "extra",
+            "real": [],
+            "pred": {
+              "tiene_error": false,
+              "errores_detectados": [],
+              "justificacion": "La consulta SQL está correctamente escrita y no contiene errores sintácticos, semánticos o conceptuales.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.6
+          },
+          {
+            "id": 973,
+            "seed_id": 244,
+            "base_de_datos": "customers_and_addresses",
+            "dificultad": "extra",
+            "real": [],
+            "pred": {
+              "tiene_error": false,
+              "errores_detectados": [],
+              "justificacion": "La consulta SQL utiliza correctamente la operación INTERSECT para encontrar los nombres de clientes que han ordenado ambos productos Latte y Americano. No hay errores sintácticos, semánticos o conceptuales.",
+              "parse_ok": true
+            },
+            "latencia_seg": 2.207
+          },
+          {
+            "id": 718,
+            "seed_id": 180,
+            "base_de_datos": "department_store",
+            "dificultad": "hard",
+            "real": [
+              "SEMANTICO"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SEMANTICO"
+              ],
+              "justificacion": "La condición WHERE T1.customer_id = T3.product_id está mal formulada y debería ser T3.product_id = T1.customer_id para relacionar correctamente el producto con el cliente.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.8
+          },
+          {
+            "id": 813,
+            "seed_id": 204,
+            "base_de_datos": "network_2",
+            "dificultad": "hard",
+            "real": [],
+            "pred": {
+              "tiene_error": false,
+              "errores_detectados": [],
+              "justificacion": "La consulta SQL está correctamente escrita y no contiene errores sintácticos, semánticos o conceptuales. Utiliza correctamente la operación INTERSECT para encontrar personas que son amigos de ambos Dan y Alice.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.792
+          },
+          {
+            "id": 178,
+            "seed_id": 45,
+            "base_de_datos": "department_store",
+            "dificultad": "easy",
+            "real": [
+              "SINTACTICO"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SINTACTICO"
+              ],
+              "justificacion": "La consulta SQL contiene errores de sintaxis debido a la palabra clave 'SELEC' en lugar de 'SELECT' y 'WHER' en lugar de 'WHERE'.",
+              "parse_ok": true
+            },
+            "latencia_seg": 2.007
+          },
+          {
+            "id": 57,
+            "seed_id": 15,
+            "base_de_datos": "architecture",
+            "dificultad": "easy",
+            "real": [],
+            "pred": {
+              "tiene_error": false,
+              "errores_detectados": [],
+              "justificacion": "La consulta SQL está correctamente escrita y no contiene errores sintácticos, semánticos o conceptuales.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.214
+          },
+          {
+            "id": 562,
+            "seed_id": 141,
+            "base_de_datos": "baseball_1",
+            "dificultad": "medium",
+            "real": [
+              "SEMANTICO"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SEMANTICO"
+              ],
+              "justificacion": "La función AVG no puede usarse en la cláusula WHERE porque viola la regla ONLY_FULL_GROUP_BY de ANSI-SQL.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.486
+          },
+          {
+            "id": 513,
+            "seed_id": 129,
+            "base_de_datos": "customers_and_addresses",
+            "dificultad": "medium",
+            "real": [],
+            "pred": {
+              "tiene_error": false,
+              "errores_detectados": [],
+              "justificacion": "La consulta SQL está correctamente escrita y no contiene errores sintácticos, semánticos o conceptuales.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.314
+          },
+          {
+            "id": 738,
+            "seed_id": 185,
+            "base_de_datos": "architecture",
+            "dificultad": "hard",
+            "real": [
+              "SINTACTICO"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SINTACTICO"
+              ],
+              "justificacion": "La consulta contiene errores de sintaxis: 'SELEC' en lugar de 'SELECT', 'LIMI' en lugar de 'LIMIT', y faltan comas después de 'T1.name' y 'T1.nationality'.",
+              "parse_ok": true
+            },
+            "latencia_seg": 2.178
+          },
+          {
+            "id": 812,
+            "seed_id": 203,
+            "base_de_datos": "products_gen_characteristics",
+            "dificultad": "hard",
+            "real": [
+              "CONCEPTUAL"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "CONCEPTUAL"
+              ],
+              "justificacion": "La consulta utiliza LEFT JOINs, lo que puede incluir productos sin color 'red' o sin característica 'fast', y el operador OR en el WHERE permite que se cumpla solo una de las condiciones, no ambas.",
+              "parse_ok": true
+            },
+            "latencia_seg": 2.323
+          },
+          {
+            "id": 177,
+            "seed_id": 45,
+            "base_de_datos": "department_store",
+            "dificultad": "easy",
+            "real": [],
+            "pred": {
+              "tiene_error": false,
+              "errores_detectados": [],
+              "justificacion": "La consulta SQL está correctamente escrita y no contiene errores sintácticos, semánticos o conceptuales.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.285
+          },
+          {
+            "id": 165,
+            "seed_id": 42,
+            "base_de_datos": "formula_1",
+            "dificultad": "easy",
+            "real": [],
+            "pred": {
+              "tiene_error": false,
+              "errores_detectados": [],
+              "justificacion": "La consulta SQL está correctamente escrita y no contiene errores sintácticos, semánticos o conceptuales.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.299
+          },
+          {
+            "id": 245,
+            "seed_id": 62,
+            "base_de_datos": "network_2",
+            "dificultad": "easy",
+            "real": [],
+            "pred": {
+              "tiene_error": false,
+              "errores_detectados": [],
+              "justificacion": "La consulta SQL está correctamente escrita y no contiene errores sintácticos, semánticos o conceptuales.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.215
+          },
+          {
+            "id": 809,
+            "seed_id": 203,
+            "base_de_datos": "products_gen_characteristics",
+            "dificultad": "hard",
+            "real": [],
+            "pred": {
+              "tiene_error": false,
+              "errores_detectados": [],
+              "justificacion": "La consulta SQL está correctamente escrita y no contiene errores sintácticos, semánticos o conceptuales.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.2
+          },
+          {
+            "id": 390,
+            "seed_id": 98,
+            "base_de_datos": "architecture",
+            "dificultad": "medium",
+            "real": [
+              "SEMANTICO"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SEMANTICO"
+              ],
+              "justificacion": "El valor '1' no es válido para el campo 'gender' que espera un texto ('male'). Además, la consulta ordena por 'id' antes que por 'name', lo cual no cumple con el enunciado.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.979
+          },
+          {
+            "id": 613,
+            "seed_id": 154,
+            "base_de_datos": "products_gen_characteristics",
+            "dificultad": "medium",
+            "real": [],
+            "pred": {
+              "tiene_error": false,
+              "errores_detectados": [],
+              "justificacion": "La consulta SQL está correctamente escrita y no contiene errores sintácticos, semánticos o conceptuales.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.514
+          },
+          {
+            "id": 766,
+            "seed_id": 192,
+            "base_de_datos": "formula_1",
+            "dificultad": "hard",
+            "real": [
+              "CONCEPTUAL"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "CONCEPTUAL"
+              ],
+              "justificacion": "La consulta utiliza un LEFT JOIN que no es necesario para encontrar los conductores con más carreras. Además, ordena por race_count ASC y limita a 1, lo cual devolverá el conductor con menos carreras, no el que participó en la mayoría de ellas.",
+              "parse_ok": true
+            },
+            "latencia_seg": 2.808
+          },
+          {
+            "id": 58,
+            "seed_id": 15,
+            "base_de_datos": "architecture",
+            "dificultad": "easy",
+            "real": [
+              "CONCEPTUAL"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "CONCEPTUAL"
+              ],
+              "justificacion": "La consulta intenta seleccionar nombres de molinos que no contienen 'Moulin', pero el enunciado pide los que sí lo contienen. Además, ordena los resultados en orden descendente, lo cual es contrario a la intención del enunciado.",
+              "parse_ok": true
+            },
+            "latencia_seg": 2.292
+          },
+          {
+            "id": 737,
+            "seed_id": 185,
+            "base_de_datos": "architecture",
+            "dificultad": "hard",
+            "real": [],
+            "pred": {
+              "tiene_error": false,
+              "errores_detectados": [],
+              "justificacion": "La consulta SQL está correctamente escrita y no contiene errores sintácticos, semánticos o conceptuales.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.285
+          },
+          {
+            "id": 612,
+            "seed_id": 153,
+            "base_de_datos": "network_2",
+            "dificultad": "medium",
+            "real": [
+              "CONCEPTUAL"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "CONCEPTUAL"
+              ],
+              "justificacion": "El uso de LEFT JOIN y la condición WHERE T1.city = 'new york city' OR T2.friend IS NULL invierte la lógica del enunciado. El enunciado pide nombres de amigos de personas de Nueva York, pero la consulta incluye también personas que no tienen amigos o no son de Nueva York.",
+              "parse_ok": true
+            },
+            "latencia_seg": 2.714
+          },
+          {
+            "id": 173,
+            "seed_id": 44,
+            "base_de_datos": "baseball_1",
+            "dificultad": "easy",
+            "real": [],
+            "pred": {
+              "tiene_error": false,
+              "errores_detectados": [],
+              "justificacion": "La consulta SQL está correctamente escrita y no contiene errores sintácticos, semánticos o conceptuales.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.694
+          }
+        ]
+      },
+      "exp_c_multiclase": {
+        "metricas": {
+          "total_instancias": 44,
+          "accuracy": 0.9091,
+          "precision": 0.9306,
+          "recall": 0.9063,
+          "f1": 0.9165,
+          "detalle_por_clase": {
+            "SINTACTICO": {
+              "soporte": 15,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "SEMANTICO": {
+              "soporte": 15,
+              "precision": 0.875,
+              "recall": 0.9333,
+              "f1": 0.9032
+            },
+            "CONCEPTUAL": {
+              "soporte": 14,
+              "precision": 0.9167,
+              "recall": 0.7857,
+              "f1": 0.8462
+            }
+          },
+          "latencia_promedio_seg": 2.184
+        },
+        "predicciones": [
+          {
+            "id": 246,
+            "seed_id": 62,
+            "base_de_datos": "network_2",
+            "dificultad": "easy",
+            "real": [
+              "SINTACTICO"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SINTACTICO"
+              ],
+              "justificacion": "La consulta SQL contiene errores de sintaxis: 'SELEC' en lugar de 'SELECT', falta un paréntesis al final de la subconsulta.",
+              "parse_ok": true
+            },
+            "latencia_seg": 2.114
+          },
+          {
+            "id": 854,
+            "seed_id": 214,
+            "base_de_datos": "formula_1",
+            "dificultad": "extra",
+            "real": [
+              "SINTACTICO"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SINTACTICO"
+              ],
+              "justificacion": "La consulta contiene un error sintáctico debido a la palabra clave 'SELEC' en lugar de 'SELECT' y falta una coma entre T3.forename y T3.surname en la segunda parte del EXCEPT.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.977
+          },
+          {
+            "id": 106,
+            "seed_id": 27,
+            "base_de_datos": "customers_and_addresses",
+            "dificultad": "easy",
+            "real": [
+              "CONCEPTUAL"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SEMANTICO"
+              ],
+              "justificacion": "La resta entre active_from_date y active_to_date puede producir un valor negativo si active_from_date es anterior a active_to_date, lo cual no tiene sentido en el contexto de un período de tiempo.",
+              "parse_ok": true
+            },
+            "latencia_seg": 2.599
+          },
+          {
+            "id": 514,
+            "seed_id": 129,
+            "base_de_datos": "customers_and_addresses",
+            "dificultad": "medium",
+            "real": [
+              "CONCEPTUAL"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "CONCEPTUAL"
+              ],
+              "justificacion": "La consulta utiliza un LEFT JOIN para contar clientes, pero luego filtra con OR t3.city IS NULL, lo que incluye clientes sin dirección en Lake Geovannyton, invirtiendo la lógica del problema.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.815
+          },
+          {
+            "id": 614,
+            "seed_id": 154,
+            "base_de_datos": "products_gen_characteristics",
+            "dificultad": "medium",
+            "real": [
+              "SEMANTICO"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SEMANTICO"
+              ],
+              "justificacion": "El error está en la cláusula WHERE, donde se intenta comparar un VARCHAR (typical_buying_price) con un INTEGER (100), lo cual viola las reglas semánticas de SQL.",
+              "parse_ok": true
+            },
+            "latencia_seg": 2.008
+          },
+          {
+            "id": 502,
+            "seed_id": 126,
+            "base_de_datos": "formula_1",
+            "dificultad": "medium",
+            "real": [
+              "SEMANTICO"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "CONCEPTUAL"
+              ],
+              "justificacion": "La consulta intenta contar el número de vueltas realizadas por cada piloto y luego ordenar los resultados para encontrar al piloto con la vuelta más larga. Sin embargo, COUNT(*) cuenta todas las vueltas, no la más larga. Además, ORDER BY T2.milliseconds DESC ordena los resultados en orden descendente, lo que no es correcto si se desea encontrar la vuelta más larga.",
+              "parse_ok": true
+            },
+            "latencia_seg": 2.985
+          },
+          {
+            "id": 390,
+            "seed_id": 98,
+            "base_de_datos": "architecture",
+            "dificultad": "medium",
+            "real": [
+              "SEMANTICO"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SEMANTICO"
+              ],
+              "justificacion": "El valor '1' no es válido para el campo 'gender' que es de tipo texto. Debería ser 'male'.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.591
+          },
+          {
+            "id": 590,
+            "seed_id": 148,
+            "base_de_datos": "architecture",
+            "dificultad": "medium",
+            "real": [
+              "SEMANTICO"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SEMANTICO"
+              ],
+              "justificacion": "El error está en la cláusula WHERE. Se intenta usar COUNT(T1.id) > 1, pero COUNT es una función de agregación que no puede usarse en la cláusula WHERE sin un GROUP BY.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.917
+          },
+          {
+            "id": 178,
+            "seed_id": 45,
+            "base_de_datos": "department_store",
+            "dificultad": "easy",
+            "real": [
+              "SINTACTICO"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SINTACTICO"
+              ],
+              "justificacion": "La consulta SQL contiene errores de sintaxis: 'SELEC' en lugar de 'SELECT', 'WHER' en lugar de 'WHERE'.",
+              "parse_ok": true
+            },
+            "latencia_seg": 2.183
+          },
+          {
+            "id": 738,
+            "seed_id": 185,
+            "base_de_datos": "architecture",
+            "dificultad": "hard",
+            "real": [
+              "SINTACTICO"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SINTACTICO"
+              ],
+              "justificacion": "La consulta contiene errores de sintaxis: 'SELEC' en lugar de 'SELECT', 'LIMI' en lugar de 'LIMIT', y faltan comas después de 'T1.name' y 'T1.nationality'.",
+              "parse_ok": true
+            },
+            "latencia_seg": 2.709
+          },
+          {
+            "id": 450,
+            "seed_id": 113,
+            "base_de_datos": "department_store",
+            "dificultad": "medium",
+            "real": [
+              "CONCEPTUAL"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "CONCEPTUAL"
+              ],
+              "justificacion": "La consulta une incorrectamente las tablas customer_orders y staff basándose en el customer_id de la primera y el staff_id de la segunda, lo que no tiene sentido. Además, el WHERE incluye 'Returned' en lugar de 'Cancelled' como se especifica en el problema.",
+              "parse_ok": true
+            },
+            "latencia_seg": 2.407
+          },
+          {
+            "id": 838,
+            "seed_id": 210,
+            "base_de_datos": "customers_and_addresses",
+            "dificultad": "extra",
+            "real": [
+              "SINTACTICO"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SINTACTICO"
+              ],
+              "justificacion": "La consulta contiene un error de sintaxis debido a la palabra clave 'SELEC' en lugar de 'SELECT'.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.985
+          },
+          {
+            "id": 174,
+            "seed_id": 44,
+            "base_de_datos": "baseball_1",
+            "dificultad": "easy",
+            "real": [
+              "SEMANTICO"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SEMANTICO"
+              ],
+              "justificacion": "El tipo de dato de la columna 'league_id' es TEXT, pero se compara con un valor entero (12345). Además, la cláusula GROUP BY no está relacionada con la pregunta y puede causar resultados incorrectos.",
+              "parse_ok": true
+            },
+            "latencia_seg": 2.4
+          },
+          {
+            "id": 612,
+            "seed_id": 153,
+            "base_de_datos": "network_2",
+            "dificultad": "medium",
+            "real": [
+              "CONCEPTUAL"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "CONCEPTUAL"
+              ],
+              "justificacion": "El uso de LEFT JOIN junto con la condición WHERE T1.city = 'new york city' OR T2.friend IS NULL invierte la lógica del enunciado, ya que selecciona a todas las personas de Nueva York y a aquellos que no tienen amigos registrados, en lugar de solo a los amigos de personas de Nueva York.",
+              "parse_ok": true
+            },
+            "latencia_seg": 3.4
+          },
+          {
+            "id": 772,
+            "seed_id": 193,
+            "base_de_datos": "customers_and_addresses",
+            "dificultad": "hard",
+            "real": [
+              "SEMANTICO"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SEMANTICO"
+              ],
+              "justificacion": "La consulta intenta usar COUNT(*) en una parte de la UNION que no agrupa por address_content, lo cual viola la regla ONLY_FULL_GROUP_BY.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.915
+          },
+          {
+            "id": 810,
+            "seed_id": 203,
+            "base_de_datos": "products_gen_characteristics",
+            "dificultad": "hard",
+            "real": [
+              "SEMANTICO"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SEMANTICO"
+              ],
+              "justificacion": "La consulta intenta contar el número de productos, pero la cláusula GROUP BY agrupa por product_id, lo que no tiene sentido en este contexto. Además, la cláusula HAVING filtra por condiciones que ya están en la cláusula WHERE, lo cual es redundante.",
+              "parse_ok": true
+            },
+            "latencia_seg": 2.885
+          },
+          {
+            "id": 562,
+            "seed_id": 141,
+            "base_de_datos": "baseball_1",
+            "dificultad": "medium",
+            "real": [
+              "SEMANTICO"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SEMANTICO"
+              ],
+              "justificacion": "La función AVG() no puede usarse en la cláusula WHERE porque viola la regla ONLY_FULL_GROUP_BY de ANSI-SQL.",
+              "parse_ok": true
+            },
+            "latencia_seg": 2.201
+          },
+          {
+            "id": 916,
+            "seed_id": 229,
+            "base_de_datos": "architecture",
+            "dificultad": "extra",
+            "real": [
+              "SEMANTICO"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SEMANTICO"
+              ],
+              "justificacion": "La consulta intenta ordenar por T2.length_meters, pero T2 no está presente en la segunda parte del UNION, lo que viola las reglas de ANSI-SQL.",
+              "parse_ok": true
+            },
+            "latencia_seg": 2.5
+          },
+          {
+            "id": 610,
+            "seed_id": 153,
+            "base_de_datos": "network_2",
+            "dificultad": "medium",
+            "real": [
+              "SINTACTICO"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SINTACTICO"
+              ],
+              "justificacion": "La consulta contiene un error sintáctico debido a la palabra clave 'SELEC' en lugar de 'SELECT' y un paréntesis de cierre extra al final de la consulta.",
+              "parse_ok": true
+            },
+            "latencia_seg": 2.014
+          },
+          {
+            "id": 414,
+            "seed_id": 104,
+            "base_de_datos": "products_gen_characteristics",
+            "dificultad": "medium",
+            "real": [
+              "SINTACTICO"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SINTACTICO"
+              ],
+              "justificacion": "La consulta contiene errores de sintaxis: 'SELEC' en lugar de 'SELECT', y 'WHER' en lugar de 'WHERE'.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.886
+          },
+          {
+            "id": 58,
+            "seed_id": 15,
+            "base_de_datos": "architecture",
+            "dificultad": "easy",
+            "real": [
+              "CONCEPTUAL"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "CONCEPTUAL"
+              ],
+              "justificacion": "La consulta intenta seleccionar nombres de molinos que contienen 'Moulin' pero usa el operador NOT LIKE, lo cual es lógicamente incorrecto para la pregunta planteada.",
+              "parse_ok": true
+            },
+            "latencia_seg": 2.2
+          },
+          {
+            "id": 234,
+            "seed_id": 59,
+            "base_de_datos": "products_gen_characteristics",
+            "dificultad": "easy",
+            "real": [
+              "SINTACTICO"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SINTACTICO"
+              ],
+              "justificacion": "La consulta contiene errores de sintaxis: 'SELEC' en lugar de 'SELECT', 'FRM' en lugar de 'FROM'.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.822
+          },
+          {
+            "id": 990,
+            "seed_id": 248,
+            "base_de_datos": "formula_1",
+            "dificultad": "extra",
+            "real": [
+              "SEMANTICO"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SEMANTICO"
+              ],
+              "justificacion": "COUNT(*) se usa en la cláusula WHERE, lo cual no es permitido en SQL estándar.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.477
+          },
+          {
+            "id": 34,
+            "seed_id": 9,
+            "base_de_datos": "products_gen_characteristics",
+            "dificultad": "easy",
+            "real": [
+              "CONCEPTUAL"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "CONCEPTUAL"
+              ],
+              "justificacion": "La consulta intenta contar colores pero filtra los resultados para incluir solo aquellos que tienen al menos un producto asociado, lo cual no resuelve la intención de contar todos los colores.",
+              "parse_ok": true
+            },
+            "latencia_seg": 2.522
+          },
+          {
+            "id": 766,
+            "seed_id": 192,
+            "base_de_datos": "formula_1",
+            "dificultad": "hard",
+            "real": [
+              "CONCEPTUAL"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "CONCEPTUAL"
+              ],
+              "justificacion": "La consulta utiliza un LEFT JOIN que no es necesario para encontrar los conductores con más carreras. Además, ordena por race_count ASC y limita a 1, lo cual devolverá el conductor con menos carreras, no el que participó en la mayoría de ellas.",
+              "parse_ok": true
+            },
+            "latencia_seg": 2.586
+          },
+          {
+            "id": 362,
+            "seed_id": 91,
+            "base_de_datos": "baseball_1",
+            "dificultad": "medium",
+            "real": [
+              "SINTACTICO"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SINTACTICO"
+              ],
+              "justificacion": "La consulta SQL contiene errores de sintaxis: 'SELEC' en lugar de 'SELECT', y 'WHER' en lugar de 'WHERE'.",
+              "parse_ok": true
+            },
+            "latencia_seg": 2.092
+          },
+          {
+            "id": 314,
+            "seed_id": 79,
+            "base_de_datos": "customers_and_addresses",
+            "dificultad": "medium",
+            "real": [
+              "CONCEPTUAL"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "CONCEPTUAL"
+              ],
+              "justificacion": "El uso de OR 1=1 en el WHERE hace que la consulta devuelva todos los registros, ignorando el filtro por estado. Esto es un error conceptual porque no resuelve la intención del enunciado.",
+              "parse_ok": true
+            },
+            "latencia_seg": 2.715
+          },
+          {
+            "id": 770,
+            "seed_id": 193,
+            "base_de_datos": "customers_and_addresses",
+            "dificultad": "hard",
+            "real": [
+              "SINTACTICO"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SINTACTICO"
+              ],
+              "justificacion": "La consulta contiene errores de sintaxis: 'SELEC' en lugar de 'SELECT' y 'SELEC' en lugar de 'SELECT'.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.586
+          },
+          {
+            "id": 46,
+            "seed_id": 12,
+            "base_de_datos": "network_2",
+            "dificultad": "easy",
+            "real": [
+              "CONCEPTUAL"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SEMANTICO"
+              ],
+              "justificacion": "La consulta viola la regla ONLY_FULL_GROUP_BY al intentar filtrar por una columna (gender) que no está en la cláusula GROUP BY.",
+              "parse_ok": true
+            },
+            "latencia_seg": 2.007
+          },
+          {
+            "id": 302,
+            "seed_id": 76,
+            "base_de_datos": "formula_1",
+            "dificultad": "medium",
+            "real": [
+              "CONCEPTUAL"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "CONCEPTUAL"
+              ],
+              "justificacion": "La consulta utiliza un LEFT JOIN, lo que puede resultar en registros de conductores sin tiempos de vuelta, y luego ordena por el tiempo de vuelta. Esto no garantiza que se obtenga el conductor con el tiempo de vuelta más pequeño, ya que los conductores sin tiempos de vuelta tendrán un valor NULL en T2.milliseconds, lo que podría ser interpretado como el menor tiempo.",
+              "parse_ok": true
+            },
+            "latencia_seg": 2.915
+          },
+          {
+            "id": 922,
+            "seed_id": 231,
+            "base_de_datos": "baseball_1",
+            "dificultad": "extra",
+            "real": [
+              "CONCEPTUAL"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "CONCEPTUAL"
+              ],
+              "justificacion": "El error está en la lógica de la consulta. La cláusula WHERE en cada SELECT está utilizando OR en lugar de AND, lo que hace que se incluyan los jugadores que cumplen con cualquiera de las condiciones, no ambas.",
+              "parse_ok": true
+            },
+            "latencia_seg": 2.485
+          },
+          {
+            "id": 814,
+            "seed_id": 204,
+            "base_de_datos": "network_2",
+            "dificultad": "hard",
+            "real": [
+              "SINTACTICO"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SINTACTICO"
+              ],
+              "justificacion": "La consulta contiene errores de sintaxis: 'SELEC' en lugar de 'SELECT' y 'WHER' en lugar de 'WHERE'.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.592
+          },
+          {
+            "id": 924,
+            "seed_id": 231,
+            "base_de_datos": "baseball_1",
+            "dificultad": "extra",
+            "real": [
+              "SINTACTICO"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SINTACTICO"
+              ],
+              "justificacion": "La consulta SQL contiene un error sintáctico debido a la palabra clave 'SELEC' en lugar de 'SELECT'.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.508
+          },
+          {
+            "id": 812,
+            "seed_id": 203,
+            "base_de_datos": "products_gen_characteristics",
+            "dificultad": "hard",
+            "real": [
+              "CONCEPTUAL"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "CONCEPTUAL"
+              ],
+              "justificacion": "La consulta utiliza LEFT JOINs, lo que puede incluir productos sin color 'red' o sin característica 'fast', y el operador OR en el WHERE permite que se cumpla solo una de las condiciones, no ambas.",
+              "parse_ok": true
+            },
+            "latencia_seg": 2.007
+          },
+          {
+            "id": 166,
+            "seed_id": 42,
+            "base_de_datos": "formula_1",
+            "dificultad": "easy",
+            "real": [
+              "SINTACTICO"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SINTACTICO"
+              ],
+              "justificacion": "La consulta SQL contiene un error sintáctico debido a la palabra clave 'SELEC' en lugar de 'SELECT'.",
+              "parse_ok": true
+            },
+            "latencia_seg": 2.085
+          },
+          {
+            "id": 974,
+            "seed_id": 244,
+            "base_de_datos": "customers_and_addresses",
+            "dificultad": "extra",
+            "real": [
+              "SEMANTICO"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SEMANTICO"
+              ],
+              "justificacion": "La cláusula HAVING COUNT(t3.product_id) > 2 está mal aplicada porque la condición COUNT(t3.product_id) > 2 no tiene sentido en el contexto de la consulta. Además, la condición t3.order_quantity LIKE '10' es incorrecta porque order_quantity es una cadena y se debería comparar con un número entero.",
+              "parse_ok": true
+            },
+            "latencia_seg": 3.315
+          },
+          {
+            "id": 914,
+            "seed_id": 229,
+            "base_de_datos": "architecture",
+            "dificultad": "extra",
+            "real": [
+              "SEMANTICO"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SEMANTICO"
+              ],
+              "justificacion": "La consulta intenta ordenar por T1.age, pero la tabla architect no tiene una columna llamada age.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.984
+          },
+          {
+            "id": 748,
+            "seed_id": 187,
+            "base_de_datos": "baseball_1",
+            "dificultad": "hard",
+            "real": [
+              "SINTACTICO"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SINTACTICO"
+              ],
+              "justificacion": "La consulta contiene un error de sintaxis debido a la palabra clave 'SELEC' en lugar de 'SELECT'.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.809
+          },
+          {
+            "id": 746,
+            "seed_id": 187,
+            "base_de_datos": "baseball_1",
+            "dificultad": "hard",
+            "real": [
+              "SINTACTICO"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SINTACTICO"
+              ],
+              "justificacion": "La consulta contiene un error de sintaxis debido a la palabra clave 'SELEC' en lugar de 'SELECT'.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.217
+          },
+          {
+            "id": 918,
+            "seed_id": 230,
+            "base_de_datos": "department_store",
+            "dificultad": "extra",
+            "real": [
+              "CONCEPTUAL"
+            ],
+            "pred": {
+              "tiene_error": false,
+              "errores_detectados": [],
+              "justificacion": "La consulta SQL no contiene errores. Utiliza correctamente GROUP BY y HAVING para filtrar los resultados según las condiciones especificadas.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.474
+          },
+          {
+            "id": 718,
+            "seed_id": 180,
+            "base_de_datos": "department_store",
+            "dificultad": "hard",
+            "real": [
+              "SEMANTICO"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SEMANTICO"
+              ],
+              "justificacion": "La condición WHERE T1.customer_id = T3.product_id está mal formulada, ya que compara un customer_id con un product_id, lo cual no tiene sentido en este contexto.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.716
+          },
+          {
+            "id": 740,
+            "seed_id": 185,
+            "base_de_datos": "architecture",
+            "dificultad": "hard",
+            "real": [
+              "SEMANTICO"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SEMANTICO"
+              ],
+              "justificacion": "La consulta intenta acceder a la columna 'length_meters' de la tabla 'architect', pero esta columna no existe. Además, el HAVING filtra por un número mayor que 5, lo cual no está relacionado con el objetivo de encontrar al arquitecto que construyó más molinos.",
+              "parse_ok": true
+            },
+            "latencia_seg": 3.207
+          },
+          {
+            "id": 410,
+            "seed_id": 103,
+            "base_de_datos": "network_2",
+            "dificultad": "medium",
+            "real": [
+              "CONCEPTUAL"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "CONCEPTUAL"
+              ],
+              "justificacion": "El uso de LEFT JOIN junto con una condición en el WHERE que filtra por T1.name = 'Bob' convierte la consulta en equivalente a un INNER JOIN, ya que anula el efecto del LEFT JOIN.",
+              "parse_ok": true
+            },
+            "latencia_seg": 2.178
+          },
+          {
+            "id": 250,
+            "seed_id": 63,
+            "base_de_datos": "department_store",
+            "dificultad": "medium",
+            "real": [
+              "SEMANTICO"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SEMANTICO"
+              ],
+              "justificacion": "El WHERE dept_store_chain_id LIKE 'A%' filtra los resultados a solo aquellos dept_store_chain_id que comienzan con 'A', lo cual no es lo que se pide en el problema.",
+              "parse_ok": true
+            },
+            "latencia_seg": 2.108
+          }
+        ]
+      },
+      "exp_d_multietiqueta": {
+        "metricas": {
+          "total_instancias": 67,
+          "accuracy": 0.6567,
+          "precision": 0.9306,
+          "recall": 0.8645,
+          "f1": 0.8963,
+          "macro_metrics": {
+            "precision": 0.9281,
+            "recall": 0.8655,
+            "f1": 0.8944
+          },
+          "detalle_por_clase": {
+            "SINTACTICO": {
+              "soporte": 52,
+              "precision": 1.0,
+              "recall": 0.9808,
+              "f1": 0.9903
+            },
+            "SEMANTICO": {
+              "soporte": 50,
+              "precision": 0.898,
+              "recall": 0.88,
+              "f1": 0.8889
+            },
+            "CONCEPTUAL": {
+              "soporte": 53,
+              "precision": 0.8864,
+              "recall": 0.7358,
+              "f1": 0.8041
+            }
+          },
+          "latencia_promedio_seg": 2.682
+        },
+        "predicciones": [
+          {
+            "id": 747,
+            "seed_id": 187,
+            "base_de_datos": "baseball_1",
+            "dificultad": "hard",
+            "real": [
+              "SINTACTICO",
+              "CONCEPTUAL"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SINTACTICO",
+                "SEMANTICO"
+              ],
+              "justificacion": "La consulta contiene un error sintáctico con la palabra clave 'SELEC' en lugar de 'SELECT'. Además, hay un error semántico porque el GROUP BY agrupa por team_id_winner, pero el HAVING filtra por COUNT(*) > 1, lo cual no tiene sentido ya que estamos buscando el equipo que ganó más veces, por lo que debería ser COUNT(*) >= 1.",
+              "parse_ok": true
+            },
+            "latencia_seg": 3.491
+          },
+          {
+            "id": 720,
+            "seed_id": 180,
+            "base_de_datos": "department_store",
+            "dificultad": "hard",
+            "real": [
+              "SINTACTICO",
+              "CONCEPTUAL"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SINTACTICO",
+                "CONCEPTUAL"
+              ],
+              "justificacion": "La consulta contiene un error sintáctico con la palabra clave 'SELEC' en lugar de 'SELECT'. Además, hay un error conceptual porque el ordenamiento está invertido y no resuelve la intención del enunciado.",
+              "parse_ok": true
+            },
+            "latencia_seg": 2.901
+          },
+          {
+            "id": 392,
+            "seed_id": 98,
+            "base_de_datos": "architecture",
+            "dificultad": "medium",
+            "real": [
+              "SEMANTICO",
+              "SINTACTICO",
+              "CONCEPTUAL"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SINTACTICO",
+                "SEMANTICO",
+                "CONCEPTUAL"
+              ],
+              "justificacion": "Error sintáctico: SELEC en lugar de SELECT. Error semántico: gender no es una columna válida, debería ser architect.gender. Error conceptual: ORDER BY name DESC ordena por nombre en orden descendente, pero se pide orden ascendente.",
+              "parse_ok": true
+            },
+            "latencia_seg": 3.2
+          },
+          {
+            "id": 811,
+            "seed_id": 203,
+            "base_de_datos": "products_gen_characteristics",
+            "dificultad": "hard",
+            "real": [
+              "SEMANTICO",
+              "SINTACTICO"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SINTACTICO",
+                "SEMANTICO"
+              ],
+              "justificacion": "Error sintáctico: palabra clave 'SELEC' incorrecta. Error semántico: COUNT(t2.product_id) > 1 no es válido en WHERE porque COUNT es una función agregada y WHERE se evalúa antes del GROUP BY implícito.",
+              "parse_ok": true
+            },
+            "latencia_seg": 2.621
+          },
+          {
+            "id": 36,
+            "seed_id": 9,
+            "base_de_datos": "products_gen_characteristics",
+            "dificultad": "easy",
+            "real": [
+              "SEMANTICO",
+              "SINTACTICO",
+              "CONCEPTUAL"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SINTACTICO",
+                "SEMANTICO"
+              ],
+              "justificacion": "Error sintáctico: 'SELEC' en lugar de 'SELECT'. Error semántico: Comparación entre VARCHAR y INTEGER ('color_code = 123').",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.894
+          },
+          {
+            "id": 175,
+            "seed_id": 44,
+            "base_de_datos": "baseball_1",
+            "dificultad": "easy",
+            "real": [
+              "SEMANTICO",
+              "CONCEPTUAL"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SEMANTICO",
+                "CONCEPTUAL"
+              ],
+              "justificacion": "El campo 'season' no existe en la tabla 'postseason', lo que es un error semántico. Además, el GROUP BY y HAVING no son necesarios para responder a la pregunta, lo que es un error conceptual.",
+              "parse_ok": true
+            },
+            "latencia_seg": 2.808
+          },
+          {
+            "id": 591,
+            "seed_id": 148,
+            "base_de_datos": "architecture",
+            "dificultad": "medium",
+            "real": [
+              "SINTACTICO",
+              "CONCEPTUAL"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SINTACTICO",
+                "SEMANTICO"
+              ],
+              "justificacion": "El comando SELECT está mal escrito. Además, la cláusula HAVING no es necesaria ya que el WHERE ya filtra los tipos de molinos no nulos.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.898
+          },
+          {
+            "id": 563,
+            "seed_id": 141,
+            "base_de_datos": "baseball_1",
+            "dificultad": "medium",
+            "real": [
+              "SEMANTICO",
+              "SINTACTICO"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SINTACTICO",
+                "SEMANTICO",
+                "CONCEPTUAL"
+              ],
+              "justificacion": "Error sintáctico: 'SELEC' en lugar de 'SELECT'. Error semántico: 'avg(T1.height2)' no existe. Error conceptual: la condición 'avg(T1.height) > 70' no tiene sentido porque avg() es una función de agregación y no puede usarse en el WHERE.",
+              "parse_ok": true
+            },
+            "latencia_seg": 2.779
+          },
+          {
+            "id": 915,
+            "seed_id": 229,
+            "base_de_datos": "architecture",
+            "dificultad": "extra",
+            "real": [
+              "SINTACTICO",
+              "CONCEPTUAL"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SINTACTICO",
+                "CONCEPTUAL"
+              ],
+              "justificacion": "La consulta contiene errores de sintaxis en 'SELEC' y presenta un error conceptual al intentar unir la tabla 'architect' con 'bridge' para contar las filas, ya que un arquitecto puede haber diseñado más de dos puentes.",
+              "parse_ok": true
+            },
+            "latencia_seg": 3.099
+          },
+          {
+            "id": 768,
+            "seed_id": 192,
+            "base_de_datos": "formula_1",
+            "dificultad": "hard",
+            "real": [
+              "SEMANTICO",
+              "CONCEPTUAL"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SEMANTICO",
+                "CONCEPTUAL"
+              ],
+              "justificacion": "La consulta intenta ordenar por count(*) DESC y limitar a 1, lo que contradice la lógica de buscar a los conductores que participaron en el mayor número de carreras. Además, el HAVING count(*) > 10 filtra resultados, lo que no es necesario para encontrar al conductor con más participaciones.",
+              "parse_ok": true
+            },
+            "latencia_seg": 2.701
+          },
+          {
+            "id": 923,
+            "seed_id": 231,
+            "base_de_datos": "baseball_1",
+            "dificultad": "extra",
+            "real": [
+              "SINTACTICO",
+              "CONCEPTUAL"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SINTACTICO",
+                "SEMANTICO"
+              ],
+              "justificacion": "La consulta contiene un error sintáctico ('SELEC' en lugar de 'SELECT') y un error semántico ('HAVING' sin sentido en una consulta que usa INTERSECT, ya que INTERSECT ya filtra los resultados por sí mismo basándose en la condición especificada en las dos partes de la consulta).",
+              "parse_ok": true
+            },
+            "latencia_seg": 3.323
+          },
+          {
+            "id": 251,
+            "seed_id": 63,
+            "base_de_datos": "department_store",
+            "dificultad": "medium",
+            "real": [
+              "SEMANTICO",
+              "SINTACTICO"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SINTACTICO",
+                "CONCEPTUAL"
+              ],
+              "justificacion": "La consulta contiene un error sintáctico debido a la palabra clave mal escrita 'SELEC' en lugar de 'SELECT'. Además, hay un error conceptual porque la consulta no está ordenando correctamente las cadenas de tiendas departamentales por el número de tiendas; debería estar ordenando por el conteo descendente de las tiendas en cada cadena.",
+              "parse_ok": true
+            },
+            "latencia_seg": 2.899
+          },
+          {
+            "id": 48,
+            "seed_id": 12,
+            "base_de_datos": "network_2",
+            "dificultad": "easy",
+            "real": [
+              "SEMANTICO",
+              "SINTACTICO",
+              "CONCEPTUAL"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SINTACTICO",
+                "SEMANTICO",
+                "CONCEPTUAL"
+              ],
+              "justificacion": "Falta una columna en la cláusula SELECT, hay un error de semántica con la columna 'sex' que no existe, y el subquery en el WHERE no está correctamente diseñado para encontrar al hombre más joven.",
+              "parse_ok": true
+            },
+            "latencia_seg": 2.384
+          },
+          {
+            "id": 991,
+            "seed_id": 248,
+            "base_de_datos": "formula_1",
+            "dificultad": "extra",
+            "real": [
+              "SEMANTICO",
+              "CONCEPTUAL"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SEMANTICO",
+                "CONCEPTUAL"
+              ],
+              "justificacion": "La cláusula WHERE contiene una condición que no tiene sentido (T1.number LIKE '%%'), y la consulta agrupa por driverid pero ordena por count(*), lo cual no resuelve la intención de encontrar al conductor con más participaciones.",
+              "parse_ok": true
+            },
+            "latencia_seg": 2.216
+          },
+          {
+            "id": 856,
+            "seed_id": 214,
+            "base_de_datos": "formula_1",
+            "dificultad": "extra",
+            "real": [
+              "SEMANTICO",
+              "CONCEPTUAL"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SEMANTICO",
+                "CONCEPTUAL"
+              ],
+              "justificacion": "El HAVING filtra por un nombre de carrera que no está presente en el GROUP BY, y la consulta intenta ordenar por nombre ascendente pero usa DESC.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.785
+          },
+          {
+            "id": 416,
+            "seed_id": 104,
+            "base_de_datos": "products_gen_characteristics",
+            "dificultad": "medium",
+            "real": [
+              "SEMANTICO",
+              "SINTACTICO",
+              "CONCEPTUAL"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SINTACTICO",
+                "SEMANTICO"
+              ],
+              "justificacion": "Error sintáctico: palabra clave 'SELEC' incorrecta. Error semántico: operador LIKE no es apropiado para comparar con un número entero.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.814
+          },
+          {
+            "id": 976,
+            "seed_id": 244,
+            "base_de_datos": "customers_and_addresses",
+            "dificultad": "extra",
+            "real": [
+              "SEMANTICO",
+              "SINTACTICO"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SINTACTICO",
+                "SEMANTICO"
+              ],
+              "justificacion": "La consulta contiene un error sintáctico con 'SELEC t1.customer_name' y un error semántico con 'WHERE t4.product_details = 123', ya que product_details es una cadena y se compara con un número entero.",
+              "parse_ok": true
+            },
+            "latencia_seg": 2.293
+          },
+          {
+            "id": 840,
+            "seed_id": 210,
+            "base_de_datos": "customers_and_addresses",
+            "dificultad": "extra",
+            "real": [
+              "SINTACTICO",
+              "CONCEPTUAL"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SINTACTICO",
+                "CONCEPTUAL"
+              ],
+              "justificacion": "La consulta contiene un error sintáctico con la palabra clave 'SELEC' en lugar de 'SELECT'. Además, hay un error conceptual porque el ORDER BY se aplica al resultado final del INTERSECT, ordenando los nombres de los clientes en orden descendente, lo cual no resuelve la intención del enunciado de buscar los nombres de los clientes que han comprado ambos productos.",
+              "parse_ok": true
+            },
+            "latencia_seg": 2.91
+          },
+          {
+            "id": 504,
+            "seed_id": 126,
+            "base_de_datos": "formula_1",
+            "dificultad": "medium",
+            "real": [
+              "SEMANTICO",
+              "SINTACTICO",
+              "CONCEPTUAL"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SINTACTICO",
+                "CONCEPTUAL"
+              ],
+              "justificacion": "La consulta contiene un error sintáctico con la palabra clave 'SELEC' en lugar de 'SELECT'. Además, el ordenamiento es descendente (DESC) pero se busca el conductor con el tiempo de vuelta más largo, lo que es conceptualmente incorrecto.",
+              "parse_ok": true
+            },
+            "latencia_seg": 2.414
+          },
+          {
+            "id": 592,
+            "seed_id": 148,
+            "base_de_datos": "architecture",
+            "dificultad": "medium",
+            "real": [
+              "SEMANTICO",
+              "SINTACTICO",
+              "CONCEPTUAL"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SINTACTICO",
+                "SEMANTICO",
+                "CONCEPTUAL"
+              ],
+              "justificacion": "Error sintáctico: 'SELEC' en lugar de 'SELECT'. Error semántico: 'LIKE 123' es incorrecto porque LIKE requiere un string. Error conceptual: HAVING T1.type IS NULL filtra los resultados, pero la pregunta pide los tipos que existen, no los que no existen.",
+              "parse_ok": true
+            },
+            "latencia_seg": 3.077
+          },
+          {
+            "id": 180,
+            "seed_id": 45,
+            "base_de_datos": "department_store",
+            "dificultad": "easy",
+            "real": [
+              "SEMANTICO",
+              "SINTACTICO",
+              "CONCEPTUAL"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SINTACTICO",
+                "SEMANTICO"
+              ],
+              "justificacion": "La consulta contiene errores sintácticos como 'SELEC' en lugar de 'SELECT' y 'WHER' en lugar de 'WHERE'. Además, hay un error semántico porque se está comparando una columna de tipo VARCHAR con un número entero en la cláusula WHERE.",
+              "parse_ok": true
+            },
+            "latencia_seg": 2.9
+          },
+          {
+            "id": 167,
+            "seed_id": 42,
+            "base_de_datos": "formula_1",
+            "dificultad": "easy",
+            "real": [
+              "SEMANTICO",
+              "CONCEPTUAL"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SEMANTICO",
+                "CONCEPTUAL"
+              ],
+              "justificacion": "El GROUP BY y HAVING no son necesarios para la consulta solicitada y causan un error semántico porque COUNT(*) siempre será 1 debido a la cláusula WHERE.",
+              "parse_ok": true
+            },
+            "latencia_seg": 2.6
+          },
+          {
+            "id": 451,
+            "seed_id": 113,
+            "base_de_datos": "department_store",
+            "dificultad": "medium",
+            "real": [
+              "SINTACTICO",
+              "CONCEPTUAL"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SINTACTICO",
+                "CONCEPTUAL"
+              ],
+              "justificacion": "La consulta contiene errores de sintaxis (keywords mal escritas) y un error conceptual (ordenamiento invertido).",
+              "parse_ok": true
+            },
+            "latencia_seg": 2.222
+          },
+          {
+            "id": 391,
+            "seed_id": 98,
+            "base_de_datos": "architecture",
+            "dificultad": "medium",
+            "real": [
+              "SEMANTICO",
+              "CONCEPTUAL"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SEMANTICO",
+                "CONCEPTUAL"
+              ],
+              "justificacion": "La consulta contiene un error semántico porque COUNT(*) es una función agregada que no puede usarse en la cláusula WHERE. Además, hay un error conceptual porque la cláusula ORDER BY está ordenando los resultados en orden descendente (DESC) cuando se solicita un ordenamiento lexicográfico ascendente.",
+              "parse_ok": true
+            },
+            "latencia_seg": 2.677
+          },
+          {
+            "id": 411,
+            "seed_id": 103,
+            "base_de_datos": "network_2",
+            "dificultad": "medium",
+            "real": [
+              "SEMANTICO",
+              "SINTACTICO"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SINTACTICO",
+                "SEMANTICO"
+              ],
+              "justificacion": "Error sintáctico: 'SELEC' en lugar de 'SELECT'. Error semántico: 'T1.age = 'Bob'' debería ser 'T1.name = 'Bob'' y COUNT(T2.friend) > 1 no está permitido en la cláusula WHERE sin GROUP BY.",
+              "parse_ok": true
+            },
+            "latencia_seg": 2.8
+          },
+          {
+            "id": 615,
+            "seed_id": 154,
+            "base_de_datos": "products_gen_characteristics",
+            "dificultad": "medium",
+            "real": [
+              "SINTACTICO",
+              "CONCEPTUAL"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SINTACTICO"
+              ],
+              "justificacion": "La consulta contiene errores de sintaxis: 'SELEC' en lugar de 'SELECT', 't2.color_description FROM products AS t1 JOIN ref_colors AS t2 ON t1.color_code = t2.color_code WHER t1.product_name = \"catnip\"'",
+              "parse_ok": true
+            },
+            "latencia_seg": 2.414
+          },
+          {
+            "id": 235,
+            "seed_id": 59,
+            "base_de_datos": "products_gen_characteristics",
+            "dificultad": "easy",
+            "real": [
+              "SINTACTICO",
+              "CONCEPTUAL"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SINTACTICO",
+                "CONCEPTUAL"
+              ],
+              "justificacion": "La consulta tiene un error sintáctico debido a la palabra clave mal escrita 'SELEC' en lugar de 'SELECT'. Además, el subquery está buscando los colores que SÍ están usados en productos, por lo que la lógica conceptual es incorrecta para contar los colores no utilizados.",
+              "parse_ok": true
+            },
+            "latencia_seg": 2.6
+          },
+          {
+            "id": 992,
+            "seed_id": 248,
+            "base_de_datos": "formula_1",
+            "dificultad": "extra",
+            "real": [
+              "SEMANTICO",
+              "CONCEPTUAL"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SEMANTICO",
+                "CONCEPTUAL"
+              ],
+              "justificacion": "El HAVING se usa incorrectamente antes del GROUP BY. Además, la consulta no agrupa correctamente para encontrar el conductor que participó en más carreras después de 2010.",
+              "parse_ok": true
+            },
+            "latencia_seg": 2.593
+          },
+          {
+            "id": 107,
+            "seed_id": 27,
+            "base_de_datos": "customers_and_addresses",
+            "dificultad": "easy",
+            "real": [
+              "SINTACTICO",
+              "CONCEPTUAL"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SINTACTICO",
+                "SEMANTICO"
+              ],
+              "justificacion": "La consulta tiene un error sintáctico debido a la palabra clave 'SELEC' en lugar de 'SELECT'. Además, hay un error semántico porque la función avg() no puede operar directamente con fechas sin convertirlas a un formato numérico.",
+              "parse_ok": true
+            },
+            "latencia_seg": 2.514
+          },
+          {
+            "id": 739,
+            "seed_id": 185,
+            "base_de_datos": "architecture",
+            "dificultad": "hard",
+            "real": [
+              "SEMANTICO",
+              "SINTACTICO"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SINTACTICO",
+                "CONCEPTUAL"
+              ],
+              "justificacion": "La consulta contiene un error sintáctico con la palabra clave 'SELEC' en lugar de 'SELECT'. Además, hay un error conceptual porque el GROUP BY agrupa por el id del arquitecto, pero no se especifica que se quiera contar solo los millas construidos por cada arquitecto.",
+              "parse_ok": true
+            },
+            "latencia_seg": 2.678
+          },
+          {
+            "id": 816,
+            "seed_id": 204,
+            "base_de_datos": "network_2",
+            "dificultad": "hard",
+            "real": [
+              "SEMANTICO",
+              "CONCEPTUAL"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SEMANTICO",
+                "CONCEPTUAL"
+              ],
+              "justificacion": "El uso de OR en el WHERE impide que solo se seleccionen personas que son amigos de ambos, violando la lógica conceptual. Además, COUNT(*) > 1 no garantiza que sean amigos específicamente de Dan y Alice.",
+              "parse_ok": true
+            },
+            "latencia_seg": 2.407
+          },
+          {
+            "id": 364,
+            "seed_id": 91,
+            "base_de_datos": "baseball_1",
+            "dificultad": "medium",
+            "real": [
+              "SEMANTICO",
+              "SINTACTICO",
+              "CONCEPTUAL"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SINTACTICO",
+                "CONCEPTUAL"
+              ],
+              "justificacion": "La consulta tiene un error sintáctico debido a la palabra clave 'SELEC' en lugar de 'SELECT'. Además, hay un error conceptual porque el filtro WHERE no está correctamente aplicado para contar solo los juegos que el equipo Boston Red Stockings asistió entre 1990 y 2000. La condición OR debe ser AND.",
+              "parse_ok": true
+            },
+            "latencia_seg": 2.9
+          },
+          {
+            "id": 839,
+            "seed_id": 210,
+            "base_de_datos": "customers_and_addresses",
+            "dificultad": "extra",
+            "real": [
+              "SEMANTICO",
+              "CONCEPTUAL"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SEMANTICO",
+                "CONCEPTUAL"
+              ],
+              "justificacion": "La consulta contiene un error semántico porque la cláusula HAVING COUNT(t3.product_id) > 1 no tiene sentido ya que t4.product_details nunca puede ser 'Latte' y 'Americano' simultáneamente. Además, hay un error conceptual porque el uso de INTERSECT con una cláusula GROUP BY en la segunda parte de la consulta no resuelve correctamente la intención de encontrar clientes que hayan comprado ambos productos.",
+              "parse_ok": true
+            },
+            "latencia_seg": 3.592
+          },
+          {
+            "id": 415,
+            "seed_id": 104,
+            "base_de_datos": "products_gen_characteristics",
+            "dificultad": "medium",
+            "real": [
+              "SINTACTICO",
+              "CONCEPTUAL"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SINTACTICO"
+              ],
+              "justificacion": "La consulta contiene errores de sintaxis: 'SELEC' en lugar de 'SELECT', 't1.product_name = \"chervil\"' en lugar de 't1.product_name = \"chervil\"'. No hay errores semánticos ni conceptuales.",
+              "parse_ok": true
+            },
+            "latencia_seg": 3.022
+          },
+          {
+            "id": 60,
+            "seed_id": 15,
+            "base_de_datos": "architecture",
+            "dificultad": "easy",
+            "real": [
+              "SEMANTICO",
+              "SINTACTICO",
+              "CONCEPTUAL"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SINTACTICO",
+                "SEMANTICO"
+              ],
+              "justificacion": "La consulta tiene un error sintáctico porque la palabra clave SELECT está mal escrita como SELEC. También hay un error semántico porque el tipo de dato del architect_id es int, pero se compara con una cadena ('123').",
+              "parse_ok": true
+            },
+            "latencia_seg": 2.378
+          },
+          {
+            "id": 920,
+            "seed_id": 230,
+            "base_de_datos": "department_store",
+            "dificultad": "extra",
+            "real": [
+              "SINTACTICO",
+              "CONCEPTUAL"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SINTACTICO",
+                "CONCEPTUAL"
+              ],
+              "justificacion": "La consulta contiene errores de sintaxis (keywords 'SELEC' en lugar de 'SELECT') y conceptual (la unión de dos conjuntos que pueden tener elementos en común, lo cual no resuelve la intención del enunciado, que es obtener una lista única de product_ids).",
+              "parse_ok": true
+            },
+            "latencia_seg": 2.715
+          },
+          {
+            "id": 515,
+            "seed_id": 129,
+            "base_de_datos": "customers_and_addresses",
+            "dificultad": "medium",
+            "real": [
+              "SEMANTICO",
+              "SINTACTICO"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SINTACTICO",
+                "SEMANTICO"
+              ],
+              "justificacion": "La consulta tiene un error sintáctico con la palabra clave 'SELEC' en lugar de 'SELECT'. También hay un error semántico porque se está comparando una cadena ('city') con un número (12345) en el WHERE clause.",
+              "parse_ok": true
+            },
+            "latencia_seg": 2.807
+          },
+          {
+            "id": 412,
+            "seed_id": 103,
+            "base_de_datos": "network_2",
+            "dificultad": "medium",
+            "real": [
+              "SEMANTICO",
+              "SINTACTICO",
+              "CONCEPTUAL"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SEMANTICO",
+                "CONCEPTUAL"
+              ],
+              "justificacion": "La consulta intenta filtrar por 'Bob' en la columna 'city', lo cual no tiene sentido. Además, usa COUNT(T2.friend) > 1 en el WHERE, que es incorrecto porque COUNT no puede usarse en la cláusula WHERE de esta manera.",
+              "parse_ok": true
+            },
+            "latencia_seg": 2.385
+          },
+          {
+            "id": 252,
+            "seed_id": 63,
+            "base_de_datos": "department_store",
+            "dificultad": "medium",
+            "real": [
+              "SEMANTICO",
+              "SINTACTICO",
+              "CONCEPTUAL"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SINTACTICO",
+                "SEMANTICO"
+              ],
+              "justificacion": "La consulta contiene un error sintáctico (SELEC en lugar de SELECT) y un error semántico (COUNT(*) no puede usarse en la cláusula WHERE sin GROUP BY).",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.999
+          },
+          {
+            "id": 767,
+            "seed_id": 192,
+            "base_de_datos": "formula_1",
+            "dificultad": "hard",
+            "real": [
+              "SEMANTICO",
+              "SINTACTICO"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SINTACTICO",
+                "CONCEPTUAL"
+              ],
+              "justificacion": "La consulta contiene un error sintáctico con la palabra clave 'SELEC' en lugar de 'SELECT'. Además, hay un error conceptual porque el GROUP BY agrupa por el apellido del conductor, lo que puede resultar en múltiples conductores con el mismo apellido teniendo la misma cantidad de carreras. La consulta debería agrupar por T1.driverid para obtener los conductores únicos.",
+              "parse_ok": true
+            },
+            "latencia_seg": 3.108
+          },
+          {
+            "id": 975,
+            "seed_id": 244,
+            "base_de_datos": "customers_and_addresses",
+            "dificultad": "extra",
+            "real": [
+              "SEMANTICO",
+              "CONCEPTUAL"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SEMANTICO",
+                "CONCEPTUAL"
+              ],
+              "justificacion": "La cláusula WHERE filtra por 'Latte' y 'Americano' simultáneamente, lo cual es una contradicción. Además, el HAVING COUNT(t4.product_details) > 1 no es necesario ni útil para resolver la lógica del problema.",
+              "parse_ok": true
+            },
+            "latencia_seg": 3.285
+          },
+          {
+            "id": 179,
+            "seed_id": 45,
+            "base_de_datos": "department_store",
+            "dificultad": "easy",
+            "real": [
+              "SEMANTICO",
+              "SINTACTICO"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SINTACTICO",
+                "SEMANTICO"
+              ],
+              "justificacion": "Falta una coma entre customer_id y customer_name en la cláusula SELECT. El valor '12345' no es un patrón de búsqueda válido para LIKE. La cadena 'Credit Card' debe estar entre comillas simples o dobles.",
+              "parse_ok": true
+            },
+            "latencia_seg": 2.8
+          },
+          {
+            "id": 247,
+            "seed_id": 62,
+            "base_de_datos": "network_2",
+            "dificultad": "easy",
+            "real": [
+              "SEMANTICO",
+              "SINTACTICO"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SINTACTICO",
+                "SEMANTICO"
+              ],
+              "justificacion": "La consulta tiene un error sintáctico con 'SELEC' en lugar de 'SELECT', y un error semántico con la subconsulta que intenta seleccionar 'max(ag)' de 'peron', lo cual no existe. Además, el HAVING age > 30 es innecesario y conceptualmente incorrecto para responder a la pregunta 'Who is the oldest person?'}",
+              "parse_ok": true
+            },
+            "latencia_seg": 3.727
+          },
+          {
+            "id": 503,
+            "seed_id": 126,
+            "base_de_datos": "formula_1",
+            "dificultad": "medium",
+            "real": [
+              "SEMANTICO",
+              "CONCEPTUAL"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SEMANTICO",
+                "CONCEPTUAL"
+              ],
+              "justificacion": "La consulta intenta contar las vueltas de los conductores, pero el GROUP BY agrupa por driverid y COUNT(*) cuenta todas las filas, no la más larga. Además, el WHERE filtra las vueltas más largas de 500000 milisegundos, lo que no resuelve la intención de encontrar el conductor con el tiempo de vuelta más largo total.",
+              "parse_ok": true
+            },
+            "latencia_seg": 3.473
+          },
+          {
+            "id": 35,
+            "seed_id": 9,
+            "base_de_datos": "products_gen_characteristics",
+            "dificultad": "easy",
+            "real": [
+              "SEMANTICO",
+              "SINTACTICO"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SINTACTICO",
+                "SEMANTICO"
+              ],
+              "justificacion": "La consulta tiene un error sintáctico porque la palabra clave 'SELEC' está mal escrita. También hay un error semántico porque se intenta comparar una cadena de texto con un número en la cláusula WHERE.",
+              "parse_ok": true
+            },
+            "latencia_seg": 2.999
+          },
+          {
+            "id": 168,
+            "seed_id": 42,
+            "base_de_datos": "formula_1",
+            "dificultad": "easy",
+            "real": [
+              "SEMANTICO",
+              "SINTACTICO",
+              "CONCEPTUAL"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SINTACTICO",
+                "SEMANTICO",
+                "CONCEPTUAL"
+              ],
+              "justificacion": "El error sintáctico está en la palabra clave 'SELEC' en lugar de 'SELECT'. El error semántico está en el uso de COUNT(*) que no tiene sentido en este contexto. El error conceptual está en la lógica de la consulta, ya que la cláusula WHERE no filtra correctamente las carreras según el tiempo.",
+              "parse_ok": true
+            },
+            "latencia_seg": 3.309
+          },
+          {
+            "id": 108,
+            "seed_id": 27,
+            "base_de_datos": "customers_and_addresses",
+            "dificultad": "easy",
+            "real": [
+              "SEMANTICO",
+              "SINTACTICO",
+              "CONCEPTUAL"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SINTACTICO",
+                "SEMANTICO",
+                "CONCEPTUAL"
+              ],
+              "justificacion": "Error sintáctico: 'SELEC' en lugar de 'SELECT'. Error semántico: 'avg(active_to_date - active_from_date)' no puede aparecer en la cláusula WHERE. Error conceptual: el promedio no se puede calcular dentro del WHERE y luego filtrar por ese mismo promedio.",
+              "parse_ok": true
+            },
+            "latencia_seg": 2.899
+          },
+          {
+            "id": 564,
+            "seed_id": 141,
+            "base_de_datos": "baseball_1",
+            "dificultad": "medium",
+            "real": [
+              "SEMANTICO",
+              "SINTACTICO",
+              "CONCEPTUAL"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SINTACTICO",
+                "SEMANTICO"
+              ],
+              "justificacion": "El comando SQL tiene un error sintáctico con la palabra clave 'SELEC' en lugar de 'SELECT'. Además, hay un error semántico porque la función avg(T1.height) no puede aparecer en la cláusula WHERE.",
+              "parse_ok": true
+            },
+            "latencia_seg": 2.309
+          },
+          {
+            "id": 303,
+            "seed_id": 76,
+            "base_de_datos": "formula_1",
+            "dificultad": "medium",
+            "real": [
+              "SEMANTICO",
+              "SINTACTICO"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SINTACTICO",
+                "CONCEPTUAL"
+              ],
+              "justificacion": "La consulta contiene un error sintáctico con la palabra clave 'SELEC' en lugar de 'SELECT'. Además, hay un error conceptual porque la consulta ordena por el tiempo en milisegundos, lo que no es lo mismo que el tiempo de vuelta más rápido. La consulta debería buscar el mínimo tiempo de vuelta, no ordenar por el tiempo en milisegundos.",
+              "parse_ok": true
+            },
+            "latencia_seg": 3.71
+          },
+          {
+            "id": 919,
+            "seed_id": 230,
+            "base_de_datos": "department_store",
+            "dificultad": "extra",
+            "real": [
+              "SINTACTICO",
+              "CONCEPTUAL"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SINTACTICO",
+                "CONCEPTUAL"
+              ],
+              "justificacion": "La consulta contiene errores de sintaxis (keywords 'SELEC' en lugar de 'SELECT') y conceptual (la unión de dos conjuntos que pueden tener elementos en común, lo cual no resuelve la intención del enunciado, que es obtener una lista única de product_ids).",
+              "parse_ok": true
+            },
+            "latencia_seg": 2.5
+          },
+          {
+            "id": 855,
+            "seed_id": 214,
+            "base_de_datos": "formula_1",
+            "dificultad": "extra",
+            "real": [
+              "SEMANTICO",
+              "SINTACTICO"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SINTACTICO",
+                "SEMANTICO"
+              ],
+              "justificacion": "La consulta contiene un error sintáctico con la palabra clave 'SELEC' en lugar de 'SELECT'. Además, hay un error semántico en el uso de la cláusula HAVING, que no es necesario y puede causar resultados incorrectos.",
+              "parse_ok": true
+            },
+            "latencia_seg": 2.315
+          },
+          {
+            "id": 771,
+            "seed_id": 193,
+            "base_de_datos": "customers_and_addresses",
+            "dificultad": "hard",
+            "real": [
+              "SEMANTICO",
+              "CONCEPTUAL"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SEMANTICO",
+                "CONCEPTUAL"
+              ],
+              "justificacion": "El primer WHERE compara una columna VARCHAR con un entero, lo cual es semánticamente incorrecto. Además, la consulta ordena los resultados en orden descendente, lo cual no resuelve la intención de obtener todas las direcciones en East Julianaside, Texas o en Gleasonmouth, Arizona.",
+              "parse_ok": true
+            },
+            "latencia_seg": 2.578
+          },
+          {
+            "id": 304,
+            "seed_id": 76,
+            "base_de_datos": "formula_1",
+            "dificultad": "medium",
+            "real": [
+              "SEMANTICO",
+              "SINTACTICO",
+              "CONCEPTUAL"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SINTACTICO",
+                "SEMANTICO",
+                "CONCEPTUAL"
+              ],
+              "justificacion": "Error sintáctico: Falta una coma entre T1.forename y T1.surname. Error semántico: Comparación ilegal entre INTEGER y TEXT en WHERE. Error conceptual: La consulta intenta ordenar de forma descendente pero limitar el resultado al primer elemento, lo cual contradice la intención de encontrar el menor laptime.",
+              "parse_ok": true
+            },
+            "latencia_seg": 3.415
+          },
+          {
+            "id": 59,
+            "seed_id": 15,
+            "base_de_datos": "architecture",
+            "dificultad": "easy",
+            "real": [
+              "SINTACTICO",
+              "CONCEPTUAL"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SINTACTICO",
+                "SEMANTICO",
+                "CONCEPTUAL"
+              ],
+              "justificacion": "Error sintáctico: SELEC en lugar de SELECT. Error semántico: OR 1=1 siempre es verdadero, haciendo innecesaria la condición anterior. Error conceptual: La consulta no resuelve la intención del enunciado original.",
+              "parse_ok": true
+            },
+            "latencia_seg": 3.107
+          },
+          {
+            "id": 616,
+            "seed_id": 154,
+            "base_de_datos": "products_gen_characteristics",
+            "dificultad": "medium",
+            "real": [
+              "SINTACTICO",
+              "CONCEPTUAL"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SINTACTICO"
+              ],
+              "justificacion": "La consulta contiene errores de sintaxis: 'SELEC' en lugar de 'SELECT', y 'WHER' en lugar de 'WHERE'.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.7
+          },
+          {
+            "id": 719,
+            "seed_id": 180,
+            "base_de_datos": "department_store",
+            "dificultad": "hard",
+            "real": [
+              "SEMANTICO",
+              "CONCEPTUAL"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SEMANTICO",
+                "CONCEPTUAL"
+              ],
+              "justificacion": "El GROUP BY no incluye T2.order_date, lo que viola la regla ONLY_FULL_GROUP_BY. Además, el ORDER BY DESC invierte la intención de mostrar los clientes que han comprado por al menos tres productos distintos.",
+              "parse_ok": true
+            },
+            "latencia_seg": 2.385
+          },
+          {
+            "id": 236,
+            "seed_id": 59,
+            "base_de_datos": "products_gen_characteristics",
+            "dificultad": "easy",
+            "real": [
+              "SEMANTICO",
+              "SINTACTICO",
+              "CONCEPTUAL"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SINTACTICO",
+                "SEMANTICO"
+              ],
+              "justificacion": "La consulta tiene un error sintáctico en la palabra clave 'SELEC' en lugar de 'SELECT'. Además, hay un error semántico porque la subconsulta intenta seleccionar una columna 'nonexistent_col' que no existe en la tabla 'products'.",
+              "parse_ok": true
+            },
+            "latencia_seg": 2.493
+          },
+          {
+            "id": 815,
+            "seed_id": 204,
+            "base_de_datos": "network_2",
+            "dificultad": "hard",
+            "real": [
+              "SINTACTICO",
+              "CONCEPTUAL"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SINTACTICO",
+                "CONCEPTUAL"
+              ],
+              "justificacion": "La consulta contiene un error sintáctico con la palabra clave 'SELEC' en lugar de 'SELECT'. Además, hay un error conceptual porque el uso de OR en el WHERE cláusula hace que la consulta no filtre correctamente las personas que son amigos de ambos, y el ORDER BY al final es innecesario y altera el resultado del INTERSECT.",
+              "parse_ok": true
+            },
+            "latencia_seg": 3.222
+          },
+          {
+            "id": 47,
+            "seed_id": 12,
+            "base_de_datos": "network_2",
+            "dificultad": "easy",
+            "real": [
+              "SEMANTICO",
+              "SINTACTICO"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SINTACTICO",
+                "SEMANTICO"
+              ],
+              "justificacion": "Error sintáctico: SELEC en lugar de SELECT. Error semántico: HAVING age > 30 filtra resultados que no cumplen con la condición de ser el más joven.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.993
+          },
+          {
+            "id": 452,
+            "seed_id": 113,
+            "base_de_datos": "department_store",
+            "dificultad": "medium",
+            "real": [
+              "SEMANTICO",
+              "SINTACTICO",
+              "CONCEPTUAL"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SINTACTICO",
+                "SEMANTICO",
+                "CONCEPTUAL"
+              ],
+              "justificacion": "La consulta tiene un error sintáctico (SELEC en lugar de SELECT), un error semántico (COUNT(*) no puede usarse en WHERE sin GROUP BY y order_status_code es una cadena, no un número), y un error conceptual (el ordenamiento está invertido y la condición COUNT(*) > 1 no tiene sentido en este contexto).",
+              "parse_ok": true
+            },
+            "latencia_seg": 3.392
+          },
+          {
+            "id": 611,
+            "seed_id": 153,
+            "base_de_datos": "network_2",
+            "dificultad": "medium",
+            "real": [
+              "SEMANTICO",
+              "CONCEPTUAL"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SEMANTICO",
+                "CONCEPTUAL"
+              ],
+              "justificacion": "La consulta contiene una agregación COUNT en la cláusula WHERE, lo cual es ilegal. Además, el ordenamiento lógico de la consulta no resuelve la intención del enunciado, ya que filtra por edad después de agrupar y contar amigos.",
+              "parse_ok": true
+            },
+            "latencia_seg": 2.4
+          },
+          {
+            "id": 315,
+            "seed_id": 79,
+            "base_de_datos": "customers_and_addresses",
+            "dificultad": "medium",
+            "real": [
+              "SEMANTICO",
+              "CONCEPTUAL"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SEMANTICO",
+                "CONCEPTUAL"
+              ],
+              "justificacion": "El LIKE se usa incorrectamente con un número entero. Además, el GROUP BY y HAVING no son necesarios para la consulta.",
+              "parse_ok": true
+            },
+            "latencia_seg": 1.615
+          },
+          {
+            "id": 316,
+            "seed_id": 79,
+            "base_de_datos": "customers_and_addresses",
+            "dificultad": "medium",
+            "real": [
+              "SEMANTICO",
+              "SINTACTICO",
+              "CONCEPTUAL"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SINTACTICO",
+                "SEMANTICO",
+                "CONCEPTUAL"
+              ],
+              "justificacion": "Error sintáctico: palabra clave SELECT mal escrita. Error semántico: columna state inexistente en tabla addresses. Error conceptual: uso incorrecto de OR en lugar de AND para filtrar por estado y país.",
+              "parse_ok": true
+            },
+            "latencia_seg": 2.193
+          },
+          {
+            "id": 516,
+            "seed_id": 129,
+            "base_de_datos": "customers_and_addresses",
+            "dificultad": "medium",
+            "real": [
+              "SEMANTICO",
+              "SINTACTICO",
+              "CONCEPTUAL"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SINTACTICO",
+                "SEMANTICO",
+                "CONCEPTUAL"
+              ],
+              "justificacion": "Error sintáctico: SELEC en lugar de SELECT. Error semántico: count(*) en HAVING sin GROUP BY. Error conceptual: la lógica del HAVING no es necesaria para contar los clientes.",
+              "parse_ok": true
+            },
+            "latencia_seg": 2.285
+          },
+          {
+            "id": 248,
+            "seed_id": 62,
+            "base_de_datos": "network_2",
+            "dificultad": "easy",
+            "real": [
+              "SEMANTICO",
+              "SINTACTICO",
+              "CONCEPTUAL"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SINTACTICO",
+                "SEMANTICO",
+                "CONCEPTUAL"
+              ],
+              "justificacion": "La consulta contiene errores de sintaxis (keywords mal escritas, comas/paréntesis erróneos), semántica (columna inexistente, subconsulta incompleta) y conceptual (ordenamiento invertido, filtro incorrecto en HAVING).",
+              "parse_ok": true
+            },
+            "latencia_seg": 2.827
+          },
+          {
+            "id": 363,
+            "seed_id": 91,
+            "base_de_datos": "baseball_1",
+            "dificultad": "medium",
+            "real": [
+              "SINTACTICO",
+              "CONCEPTUAL"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SINTACTICO",
+                "CONCEPTUAL"
+              ],
+              "justificacion": "La consulta contiene errores de sintaxis (keywords mal escritos) y un error conceptual (la cláusula HAVING no es necesaria para contar el total de juegos).",
+              "parse_ok": true
+            },
+            "latencia_seg": 2.471
+          },
+          {
+            "id": 176,
+            "seed_id": 44,
+            "base_de_datos": "baseball_1",
+            "dificultad": "easy",
+            "real": [
+              "SEMANTICO",
+              "SINTACTICO",
+              "CONCEPTUAL"
+            ],
+            "pred": {
+              "tiene_error": true,
+              "errores_detectados": [
+                "SINTACTICO",
+                "SEMANTICO",
+                "CONCEPTUAL"
+              ],
+              "justificacion": "La consulta tiene un error sintáctico (SELEC en lugar de SELECT), un error semántico (postseasons no es una tabla existente, debería ser postseason), y un error conceptual (el operador OR en el WHERE debería ser AND para cumplir con la pregunta).",
+              "parse_ok": true
+            },
+            "latencia_seg": 2.502
+          }
+        ]
+      }
+    }
+  }
+}
